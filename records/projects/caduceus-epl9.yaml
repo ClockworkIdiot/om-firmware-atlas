@@ -1,0 +1,54 @@
+schema_version: 1
+records:
+- type: project
+  id: project.caduceus-epl9
+  title: Caduceus for E-PL9
+  summary: Shows that the PEN E-PL9 has the colour engine Caduceus needs, and that one tested camera refused every firmware
+    update from an SD card.
+  source_refs:
+  - source.caduceus-epl9.summary
+  - source.caduceus-epl9.recovery
+  - source.caduceus-epl9.hook
+  topics:
+  - colour
+  - platform
+  - emulation
+  last_reviewed: '2026-12-24'
+  url: https://github.com/JuiceLee999/caduceus-epl9
+  kind: research
+  camera_ids:
+  - camera.epl9
+  contribution_home: https://github.com/JuiceLee999/caduceus-epl9/issues
+  related_projects:
+  - project.epl9-lab
+  - project.caduceus-ep7
+  status_summary: No changed firmware was ever installed. The newest commit is from 2026-11-08. The main page is still the
+    one from Caduceus for E-P7; its install steps do not apply to an E-PL9.
+  tagline: Why Caduceus looks cannot be installed on the PEN E-PL9 yet.
+  description:
+  - The E-PL9 carries nearly the same colour code as the E-P7, but no menu that uses it. A small patch turns the Custom
+    picture mode into a film look, and it passes its checks in an emulator.
+  - It cannot be installed. The author's camera read update files from the card and refused them all, including the official
+    1.1 file. The cause was not found in the main firmware.
+  - For now the project offers recipes for the settings the camera already has.
+  maintainers:
+  - label: JuiceLee999
+    url: https://github.com/JuiceLee999
+  camera_notes:
+  - camera_id: camera.epl9
+    note: The camera in this project refused SD card updates, including the official file.
+  features:
+  - name: Look in the Custom picture mode
+    summary: Built and checked in an emulator; cannot be installed.
+    camera_ids:
+    - camera.epl9
+    status: research
+    themes:
+    - film-looks
+    source_ref: source.caduceus-epl9.summary
+  - name: Update refusal tests
+    summary: Four files tried on a camera, all refused or ignored.
+    camera_ids:
+    - camera.epl9
+    status: research
+    source_ref: source.caduceus-epl9.recovery

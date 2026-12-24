@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.omd-add-on-firmware.readme
+  title: OMD Add-on Firmware overview
+  summary: State, downloads and the two builds.
+  source_kind: github-file
+  repo_id: repo.pongallery-omd-add-on-firmware
+  path: README.md
+  commit: 00fa3e1a8971587f0028b733e952996325414350
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.omd-add-on-firmware.development
+  title: OMD Add-on Firmware development notes
+  summary: E-M10 Mark III tone tables, field reports, checks and what is unverified.
+  source_kind: github-file
+  repo_id: repo.pongallery-omd-add-on-firmware
+  path: docs/DEVELOPMENT.md
+  commit: 00fa3e1a8971587f0028b733e952996325414350
+  last_reviewed: '2026-12-24'

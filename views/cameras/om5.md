@@ -150,6 +150,8 @@ Version/build scope only; exact stock-container digest is not imported.
 - [OM-Emu](../projects/om-emu.md#for-om5) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Historical manual update research](../projects/manual-update.md#for-om5) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-om5) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
+- [OM-5 research notes](../projects/om5-research-notes.md#for-om5) · [Repository or project home](https://github.com/przestaw/OM-5-firmware-patches)
+- [OM-5 USB tethering](../projects/om5-usb-tether.md#for-om5) · [Repository or project home](https://github.com/hexonMD/om5-usb-tether)
 
 ## Named addresses { #address-list }
 

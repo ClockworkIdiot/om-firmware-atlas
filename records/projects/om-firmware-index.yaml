@@ -1,0 +1,42 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-firmware-index
+  title: OM Firmware Index
+  summary: 'A searchable list of official Olympus and OM SYSTEM firmware: 159 cameras with model codes, newest versions
+    and file names.'
+  source_refs:
+  - source.om-firmware-index.readme
+  - source.om-firmware-index.delivery
+  topics:
+  - tooling
+  - platform
+  last_reviewed: '2026-12-24'
+  url: https://github.com/Knix6593/om-firmware-index
+  kind: reference
+  camera_ids: []
+  contribution_home: https://github.com/Knix6593/om-firmware-index/issues
+  related_projects:
+  - project.manual-update
+  status_summary: A prototype, updated on 2026-12-24. No licence has been chosen yet, so ask before you reuse the data.
+  tagline: Look up the newest official firmware and model code of almost any Olympus camera.
+  description:
+  - Search by camera name, model code or year. For each camera it gives the newest version, the file name and whether the
+    maker's server still offers it.
+  - A separate document explains how the update service works, which helps if the official program no longer runs on your
+    computer.
+  - It holds no firmware files. The author marks entries that are inferred or not tested.
+  maintainers:
+  - label: Knix6593
+    url: https://github.com/Knix6593
+  features:
+  - name: Searchable index
+    summary: Official firmware for 159 cameras, by name, code and year.
+    camera_ids: []
+    status: alpha
+    source_ref: source.om-firmware-index.readme
+  - name: Update service notes
+    summary: The request, the reply and the file naming.
+    camera_ids: []
+    status: released
+    source_ref: source.om-firmware-index.delivery

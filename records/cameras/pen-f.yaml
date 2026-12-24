@@ -21,4 +21,6 @@ records:
   - project.ghidra-mn103
   - project.caduceus-pen-f
   - project.omcap
+  - project.pen-f-tone-grain
+  - project.olyom-isp-bench
   coverage: initial-review

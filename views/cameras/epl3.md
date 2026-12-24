@@ -10,6 +10,9 @@ Model E086
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [Fovea-Film](#fovea-film) · [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -17,7 +20,35 @@ Model E086
 - **Check the model.** These mods are for the PEN E-PL3 only.
 - **Check the firmware.** The mods below start from official firmware 1.6. Your camera's settings show its version.
 
-No firmware release is published for this camera yet. [See what is being worked on](#in-development).
+
+<section class="model-panel" markdown="1">
+
+## Fovea-Film { #fovea-film }
+
+**V1.1**, 18 Dec 2026 · For official firmware 1.6
+{ .release-scope }
+
+[Install guide](https://github.com/ofo10/Fovea-Film/blob/main/README.md#install){ .btn .btn-primary } · [Release notes & files](https://github.com/ofo10/Fovea-Film/releases/tag/V1.1)
+
+**What you get**
+
+- **161 film looks.** Kodak, Fujifilm, Polaroid, Leica, black and white and more, with favourites.
+- **Grain, halation and light leaks.** Two sizes of grain, a red glow around highlights and a different leak on each shot.
+- **XPan frame and date stamp.** Black bars around a 65:24 strip, and an orange or red date.
+- [2 more features](../projects/fovea-film.md#features)
+
+**How it was tested.** No camera test recorded for this release.
+
+<div class="install-facts" markdown="1">
+
+- **Easiest: download it and follow the steps.** A web browser, your own official 1.6 file, a charged battery and an SD card. The patcher runs on your computer and does not upload the file.
+- **Going back to stock.** Delete FOVEA.BIN from the card and the camera starts as stock. The page does not describe removing the loader.
+
+</div>
+
+[Full project details](../projects/fovea-film.md#for-epl3)
+
+</section>
 
 ## In development { #in-development }
 
@@ -48,6 +79,7 @@ No release is published, so you build this yourself.
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
 - [Ask other owners](../../docs/community.md).
+- [Report a camera result](https://github.com/xulfr/om-firmware-atlas/issues/new?template=camera-report.yml&target=Olympus+PEN+E-PL3+%C2%B7+stock+firmware%3A+), whether it worked or not.
 
 </section>
 
@@ -94,6 +126,7 @@ Stock update file OLY_E_086_1600_0000_0000.BIN, 46,596,160 bytes; the input the 
 
 - [fovea](../projects/fovea.md#for-epl3) · [Repository or project home](https://github.com/leanderkuehnel0/fovea)
 - [E-PL3 firmware research](../projects/epl3-research.md#for-epl3) · [Repository or project home](https://github.com/sympho-ru/olympus-e-pl3-research)
+- [Fovea-Film](../projects/fovea-film.md#for-epl3) · [Repository or project home](https://github.com/ofo10/Fovea-Film)
 
 ## Named addresses { #address-list }
 

@@ -1,0 +1,93 @@
+schema_version: 1
+records:
+- type: project
+  id: project.exspark
+  title: EXSpark
+  summary: RAW photos, manual exposure, manual focus, white balance and Lua scripts for the 2001 CAMEDIA C-2, also sold
+    as D-230.
+  source_refs:
+  - source.exspark.readme
+  - source.exspark.recovery
+  - source.exspark.changelog
+  - source.exspark.harness
+  topics:
+  - capture
+  - colour
+  - interfaces
+  - emulation
+  last_reviewed: '2026-12-24'
+  url: https://github.com/FamousMaslina/EXSpark
+  kind: mod
+  camera_ids:
+  - camera.c2
+  contribution_home: https://github.com/FamousMaslina/EXSpark/issues
+  related_projects: []
+  status_summary: Version 3.1 (2026-12-20) is the stable release; 3.2 RC2 (2026-12-23) is a pre-release. The author tests
+    on their own C-2, and the newest menu changes passed computer tests only. Going back to stock worked with an earlier
+    version.
+  tagline: RAW and full manual control for a 2 megapixel compact from 2001.
+  description:
+  - The C-2 only took automatic JPEGs. EXSpark adds aperture and shutter priority, manual exposure from 4 seconds to 1/1000,
+    ISO 100 to 400 and a 10-bit RAW file beside each JPEG. A RAW histogram shows in playback.
+  - The pre-release adds manual focus, your own white balance and an outline of the focus area. Small Lua scripts can draw
+    on the screen.
+  - You install a firmware file, then add the program to the SmartMedia card. Movies, bursts and panorama are switched off
+    to free memory.
+  maintainers:
+  - label: FamousMaslina
+    url: https://github.com/FamousMaslina
+  links:
+  - label: Install steps for 3.1
+    url: https://github.com/FamousMaslina/EXSpark/blob/main/versions/fw-v3.1-core-v1.1/RELEASE-NOTES.md
+  camera_notes:
+  - camera_id: camera.c2
+    note: Only for the worldwide C-2 and D-230 with firmware v973u-75. Do not install it on any other camera. Version 3.1
+      is the stable one; newer files are pre-releases.
+  features:
+  - name: RAW with JPEG
+    summary: A 10-bit RAW file with each JPEG, for RAWSpark or a DNG converter.
+    camera_ids:
+    - camera.c2
+    status: released
+    themes:
+    - exposure
+    source_ref: source.exspark.readme
+  - name: Manual exposure
+    summary: Aperture, shutter and manual modes, from 4 seconds to 1/1000, with an exposure meter.
+    camera_ids:
+    - camera.c2
+    status: released
+    themes:
+    - exposure
+    source_ref: source.exspark.readme
+  - name: Lua scripts
+    summary: Small programs from the card that add widgets and tools.
+    camera_ids:
+    - camera.c2
+    status: released
+    themes:
+    - screens
+    - card-loaded
+    source_ref: source.exspark.readme
+  - name: Manual focus
+    summary: Set the lens step by step, closer than the stock macro limit.
+    camera_ids:
+    - camera.c2
+    status: beta
+    themes:
+    - focus-aids
+    source_ref: source.exspark.readme
+  - name: Your own white balance
+    summary: Red and blue gains, colour shift and a reading from white paper.
+    camera_ids:
+    - camera.c2
+    status: beta
+    themes:
+    - colour-editing
+    source_ref: source.exspark.readme
+  - name: EXS-Harness emulator
+    summary: Runs parts of the C-2 and C-720 Ultra Zoom firmware on a computer. The author uses it to try changes first.
+    camera_ids:
+    - camera.c2
+    status: released
+    source_ref: source.exspark.harness

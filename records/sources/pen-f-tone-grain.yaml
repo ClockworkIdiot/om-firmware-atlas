@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.pen-f-tone-grain.grain
+  title: PEN-F colour grain
+  summary: Camera controls, storage and capture path of the grain setting.
+  source_kind: github-file
+  repo_id: repo.kterui9019-oly-fw-analysis
+  path: docs/color/pen-f/COLOR_GRAIN.md
+  commit: 8f99f49b235b12ff585f733ae50675df280a3252
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.pen-f-tone-grain.tone
+  title: PEN-F RGB tone curves
+  summary: How the four-channel tone editor works and stores its values.
+  source_kind: github-file
+  repo_id: repo.kterui9019-oly-fw-analysis
+  path: docs/color/pen-f/TONE_RGB.md
+  commit: 8f99f49b235b12ff585f733ae50675df280a3252
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.pen-f-tone-grain.shading
+  title: PEN-F creative shading
+  summary: How the stock vignette works and the gentler version.
+  source_kind: github-file
+  repo_id: repo.kterui9019-oly-fw-analysis
+  path: docs/color/pen-f/SHADING.md
+  commit: 8f99f49b235b12ff585f733ae50675df280a3252
+  last_reviewed: '2026-12-24'

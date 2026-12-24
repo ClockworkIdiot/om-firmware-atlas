@@ -109,6 +109,12 @@ No release page is published. The install guide says where to get the file.
 
 [Full project details](../projects/em1-ii-firmware-hack.md#for-em1-ii)
 
+### Caduceus for E-M1 Mark II { #caduceus-em1-ii }
+
+There is no install guide or finished file for this camera, so none is linked. EM12 Firmware offers a finished file with similar features.
+
+[Full project details](../projects/caduceus-em1-ii.md#for-em1-ii)
+
 
 ## Going back, and getting help { #help }
 
@@ -143,6 +149,9 @@ Stock update file OLY_E_125_3700_0000_0000.BIN.
 - [em1II-final-mod](../projects/em1-ii-final-mod.md#for-em1-ii) · [Repository or project home](https://github.com/Rezurmas/em1ii-final-mod)
 - [EM12 Firmware](../projects/em12-firmware.md#for-em1-ii) · [Repository or project home](https://github.com/jinl1874/em12-firmware)
 - [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md#for-em1-ii) · [Repository or project home](https://github.com/muen-labs/em1-2-firmware-hack)
+- [Caduceus for E-M1 Mark II](../projects/caduceus-em1-ii.md#for-em1-ii) · [Repository or project home](https://github.com/emudojo/caduceus)
+- [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md#for-em1-ii) · [Repository or project home](https://github.com/kylemsguy/oly_fw_analysis)
+- [E-M1 Capture (omcap)](../projects/omcap.md#for-em1-ii) · [Repository or project home](https://github.com/HolmHaensel/omcap)
 
 ## Named addresses { #address-list }
 

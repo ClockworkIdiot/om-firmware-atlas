@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.e500-firmware-mods.readme
+  title: E-500 bracketing mod overview
+  summary: What changes, the presets, camera test results and use in the field.
+  source_kind: github-file
+  repo_id: repo.kingarthur10-olympus-e-500
+  path: README.md
+  commit: ceb5e7e6b404608a4fc73b0eb76473937bc42972
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.e500-firmware-mods.build
+  title: 'E-500 bracketing mod: build and install'
+  summary: Build steps, custom presets, install steps and going back.
+  source_kind: github-file
+  repo_id: repo.kingarthur10-olympus-e-500
+  path: Olympus E-500/README.md
+  commit: ceb5e7e6b404608a4fc73b0eb76473937bc42972
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.e500-firmware-mods.safety
+  title: E-500 flashing safety
+  summary: Why the risk is higher on this camera and the project's own rules.
+  source_kind: github-file
+  repo_id: repo.kingarthur10-olympus-e-500
+  path: docs/safety.md
+  commit: ceb5e7e6b404608a4fc73b0eb76473937bc42972
+  last_reviewed: '2026-12-24'

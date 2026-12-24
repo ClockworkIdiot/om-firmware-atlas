@@ -24,4 +24,5 @@ records:
   - project.ghidra-mn103
   - project.omkit
   - project.om5-ii-jp-english
+  - project.om-tether-browser
   coverage: initial-review

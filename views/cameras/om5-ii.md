@@ -227,6 +227,7 @@ Stock update file OLY_E_148_1100_0000_0000.BIN, 90,832,896 bytes, with its SHA-2
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-om5-ii) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [OMKit](../projects/omkit.md#for-om5-ii) · [Repository or project home](https://github.com/necrostaz/omkit)
 - [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md#for-om5-ii) · [Repository or project home](https://github.com/aabramovsky/om5-ii-jp-english-research)
+- [OM Tether (browser)](../projects/om-tether-browser.md#for-om5-ii) · [Repository or project home](https://github.com/avold1/om-tether)
 
 ## Named addresses { #address-list }
 

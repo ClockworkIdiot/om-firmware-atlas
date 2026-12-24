@@ -2,7 +2,7 @@
 
 # fenykl
 
-A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
+A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II, with a PEN E-PL8 port.
 
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
@@ -20,7 +20,7 @@ A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II
 
 </div>
 
-**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii) · **Maintained by** [atx](https://github.com/atx)
+**Type:** mod · **Cameras:** [OM-D E-M10 Mark II](#for-em10-ii), [PEN E-PL8](#for-epl8) · **Maintained by** [atx](https://github.com/atx)
 { .facts }
 
 ![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
@@ -51,6 +51,20 @@ fenykl once also targeted the PEN E-PL3. The README says that support ended, wit
 { .card-get }
 
 [Install a mod on this camera](../cameras/em10-ii.md) · [Research and tests](../cameras/em10-ii.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### PEN E-PL8 { #for-epl8 }
+
+**For this camera:** Listed for this camera: PEN E-PL8 port (testing).
+{ .card-for }
+
+**Get it:** No release for this camera yet.
+{ .card-get }
+
+[Install a mod on this camera](../cameras/epl8.md) · [Research and tests](../cameras/epl8.md#research)
 
 </div>
 
@@ -205,6 +219,18 @@ Three extra entries in the stock Picture Mode list (Pixel Crisp, Arcade-32, Hand
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**PEN E-PL8 port** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-pen-e-pl8-port }
+
+The loader, focus distance, depth of field and a slowest shutter speed for Auto ISO on the E-PL8, in a fork by rafaelfrancisco-dev. Tested on one camera. The focus meter has not run there yet.
+
+[PEN E-PL8](../cameras/epl8.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Gallery
@@ -251,5 +277,7 @@ No release; the README calls it an early-stage experimental project, not ready f
 - [fenykl own DSP programs](../sources/fenykl.dsp.md)
 - [E-M10 II DSP core explainer](../sources/fenykl.dsp-explainer.md)
 - [Caduceus Discord — #other-firmware](../sources/caduceus-discord.other-firmware.md)
+- [fenykl on the PEN E-PL8: overview and install](../sources/fenykl.epl8-readme.md)
+- [fenykl PEN E-PL8 port notes](../sources/fenykl.epl8.md)
 
 [Canonical record](../../records/projects/fenykl.yaml) · Last reviewed 6 Dec 2026.

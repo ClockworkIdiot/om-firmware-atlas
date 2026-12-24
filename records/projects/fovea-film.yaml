@@ -1,0 +1,89 @@
+schema_version: 1
+records:
+- type: project
+  id: project.fovea-film
+  title: Fovea-Film
+  summary: 161 film looks with a picker on the Fn button, grain, light leaks, a date stamp and XPan frames for the PEN E-PL3
+    on 1.6.
+  source_refs:
+  - source.fovea-film.readme
+  topics:
+  - colour
+  - capture
+  - display
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/ofo10/Fovea-Film
+  kind: mod
+  camera_ids:
+  - camera.epl3
+  contribution_home: https://github.com/ofo10/Fovea-Film/issues
+  related_projects:
+  - project.fovea
+  - project.fenykl
+  - project.epl3-research
+  status_summary: Released as version 1.1 (2026-12-18). The page lists known faults, but does not say in detail what was
+    tested on a camera. The repository states no licence for the whole; its credits name the licence of each part.
+  install_guides:
+  - camera_id: camera.epl3
+    firmware_id: firmware.epl3-1600
+    url: https://github.com/ofo10/Fovea-Film/blob/main/README.md#install
+    effort: easy
+    needs: A web browser, your own official 1.6 file, a charged battery and an SD card. The patcher runs on your computer
+      and does not upload the file.
+    going_back: Delete FOVEA.BIN from the card and the camera starts as stock. The page does not describe removing the loader.
+    checked_on: '2026-12-24'
+  tagline: A film shelf with 161 looks for the PEN E-PL3.
+  description:
+  - Press Fn to browse film canisters by maker, star your favourites and shoot. The look shows in live view. Grain, a red
+    glow around highlights, random light leaks and a date stamp are extras you can switch on.
+  - It is built on fovea and keeps its focus aids. The camera is updated once with a web page that patches your own firmware
+    file on your computer. The looks then live on the SD card.
+  - Grain adds about 4 to 5 seconds per photo, and some picture effects take a few seconds too.
+  maintainers:
+  - label: ofo10
+    url: https://github.com/ofo10
+  features:
+  - name: 161 film looks
+    summary: Kodak, Fujifilm, Polaroid, Leica, black and white and more, with favourites.
+    camera_ids:
+    - camera.epl3
+    status: released
+    themes:
+    - film-looks
+    - monochrome
+    - card-loaded
+    source_ref: source.fovea-film.readme
+  - name: Grain, halation and light leaks
+    summary: Two sizes of grain, a red glow around highlights and a different leak on each shot.
+    camera_ids:
+    - camera.epl3
+    status: released
+    themes:
+    - grain-and-glow
+    source_ref: source.fovea-film.readme
+  - name: XPan frame and date stamp
+    summary: Black bars around a 65:24 strip, and an orange or red date.
+    camera_ids:
+    - camera.epl3
+    status: released
+    themes:
+    - aspect-ratios
+    source_ref: source.fovea-film.readme
+  - name: Fun effects
+    summary: Twenty-five extras such as Game Boy, night vision, newspaper and expired film.
+    camera_ids:
+    - camera.epl3
+    status: released
+    themes:
+    - film-looks
+    source_ref: source.fovea-film.readme
+  - name: Peaking, zebra and histogram
+    summary: Shooting aids in live view, with focus distance and depth of field.
+    camera_ids:
+    - camera.epl3
+    status: released
+    themes:
+    - focus-aids
+    - screens
+    source_ref: source.fovea-film.readme

@@ -10,6 +10,9 @@ records:
   - source.emu.readme-current
   - source.emu.modelcheck-nov19
   - source.emu.mcp
+  - source.emu.fork-e113
+  - source.emu.fork-e101
+  - source.emu.fork-mcp
   topics:
   - emulation
   - platform
@@ -107,3 +110,19 @@ records:
       and read settings or memory. Added on 2026-12-23.'
     camera_ids: []
     source_ref: source.emu.mcp
+  - name: Original E-M10 port (fork)
+    summary: A branch by matozoid runs the first E-M10, a body OM-Emu itself lists as not tried.
+    camera_ids: []
+    status: in-development
+    source_ref: source.emu.fork-e113
+  - name: E-PM2 port (fork)
+    summary: A branch by cfu288, who also runs EPM2Mod, adds the PEN E-PM2 and a model of the processor's data cache.
+    camera_ids: []
+    status: in-development
+    source_ref: source.emu.fork-e101
+  - name: Debugger for AI tools (fork)
+    summary: A branch by yogihybo gives the MCP server single steps, breakpoints, watchpoints and a view of the stack
+      and tasks.
+    camera_ids: []
+    status: in-development
+    source_ref: source.emu.fork-mcp

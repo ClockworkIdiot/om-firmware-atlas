@@ -8,11 +8,13 @@ Exact ID: `camera.em5-ii`. Codes: E118. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5-ii.yaml](../../../records/cameras/em5-ii.yaml) | Identity and aliases | 495 | ~124 |
+| [em5-ii.yaml](../../../records/cameras/em5-ii.yaml) | Identity and aliases | 536 | ~134 |
 | [em5-ii-4100.yaml](../../../records/firmware/em5-ii/em5-ii-4100.yaml) | OM-D E-M5 Mark II firmware 4.1 | 551 | ~138 |
 
 ## Existing project homes
 
 - [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md): A Caduceus port for the E-M5 Mark II on 4.1 with film looks, a focus distance bar, preset manual focus and a screenshot button.
+- [E-M5 Mark II colour research](../projects/em5ii-fw.md): Shows that the E-M5 Mark II on 4.1 holds the unused colour table behind the PEN-F colour wheel. Research only.
+- [OMLight](../projects/omlight.md): A small Android app for saving photos and shooting by remote over the camera's Wi-Fi. In Japanese.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

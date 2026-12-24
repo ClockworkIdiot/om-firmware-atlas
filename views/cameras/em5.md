@@ -10,6 +10,9 @@ Model E097
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [Mark One](#mark-one) · [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -46,6 +49,28 @@ Model E097
 
 </section>
 
+## In development { #in-development }
+
+### E-M5 shutter fault fix { #em5-shutter-fix }
+
+A second life for an original E-M5 that switches off after each photo.
+
+- **Shooting with a dead front curtain.** The camera no longer powers off with fault 8903 after each photo.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/skykery/em5-shutter-fix/blob/master/README.md#steps){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. Only for a camera that already shows fault 8903.
+- **Going back to stock.** The program also writes the official 2.3 file in the 1-stock folder. The guide has you install that one first; the same steps bring it back.
+
+</div>
+
+[Full project details](../projects/em5-shutter-fix.md#for-em5)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -77,6 +102,7 @@ Stock update file OLY_E_097_2300_0000_0000.BIN.
 ## Projects and repositories
 
 - [Mark One](../projects/mark-one.md#for-em5) · [Repository or project home](https://github.com/superhighfives/mark-one)
+- [E-M5 shutter fault fix](../projects/em5-shutter-fix.md#for-em5) · [Repository or project home](https://github.com/skykery/em5-shutter-fix)
 
 ## Sources and record
 

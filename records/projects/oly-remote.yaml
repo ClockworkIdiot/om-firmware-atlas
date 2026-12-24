@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: project
+  id: project.oly-remote
+  title: Oly Remote
+  summary: An open source Android remote with live view and full exposure control for cameras with Wi-Fi. No ads, no account.
+  source_refs:
+  - source.oly-remote.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/RigacciOrg/oly-remote
+  kind: tool
+  camera_ids: []
+  contribution_home: https://github.com/RigacciOrg/oly-remote/issues
+  related_projects:
+  - project.omlight
+  - project.olympus-wifi
+  status_summary: Version 1.0 build 25 is from 2026-12-20. The page does not list the cameras it was tested with.
+  tagline: A simple Wi-Fi remote for Android.
+  description:
+  - Live view fills the phone, with controls that follow what the chosen mode allows. Tap to focus, tap to shoot, or use
+    the self-timer and power zoom.
+  - A companion app, Oly ImageShare, handles browsing and downloading. It works with the official firmware and changes nothing
+    in the camera.
+  maintainers:
+  - label: RigacciOrg
+    url: https://github.com/RigacciOrg
+  features:
+  - name: Remote control with live view
+    summary: P, A, S, M and movie, with ISO, speed, aperture, white balance and drive mode.
+    camera_ids: []
+    status: released
+    themes:
+    - computer
+    source_ref: source.oly-remote.readme

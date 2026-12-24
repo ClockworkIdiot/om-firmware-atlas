@@ -23,7 +23,7 @@ A loader flashed once, then core, modules and settings from the SD card. OM-5 Ma
 **Type:** mod · **Cameras:** [OM-5 Mark II](#for-om5-ii) · **Latest release:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · **Maintained by** [necrostaz](https://github.com/necrostaz)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 5 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Live ND32 and ND64 (LIVEND)</li><li>Filters and favourites for film looks</li><li>Lenses on stills</li><li>Card-loaded core and modules</li><li>Creative profiles (CREATPRF)</li><li>Film look (FILMLOOK)</li></ul><p>and 6 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -49,7 +49,7 @@ The main modules are CREATPRF and FILMLOOK; 0.4.0 adds LIVEND. CREATPRF shows th
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 11 features, including Live ND32 and ND64 (LIVEND), Filters and favourites for film looks and Lenses on stills.
+**For this camera:** 12 features, including Live ND32 and ND64 (LIVEND), Filters and favourites for film looks and Lenses on stills.
 { .card-for }
 
 **Get it:** [v0.4.0](https://github.com/necrostaz/omkit/releases/tag/v0.4.0), 23 Dec 2026 · [Install guide](https://github.com/necrostaz/omkit/blob/main/docs/platform/om5m2/fw1100/install.md)
@@ -198,6 +198,18 @@ Modules can share one hook, offer services to each other and add support for the
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Live GND2 and GND4** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-live-gnd2-and-gnd4 }
+
+A graduated filter made in the camera, for JPEG and RAW, on a branch by sgirard84. GND2 was tried on a camera; GND4 was not. The line between sky and ground is set in a file on the card.
+
+[OM-5 Mark II](../cameras/om5-ii.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -251,5 +263,6 @@ Release 0.4.0 (2026-12-23) for the OM-5 Mark II on firmware 1.1 adds filters and
 - [OMKit preset programs](../sources/omkit.apps.md)
 - [OMKit releases](../sources/omkit.releases.md)
 - [OMKit 0.4.0 changes](../sources/omkit.v040.md)
+- [OMKit Live GND module](../sources/omkit.livegnd.md)
 
 [Canonical record](../../records/projects/omkit.yaml) · Last reviewed 23 Dec 2026.

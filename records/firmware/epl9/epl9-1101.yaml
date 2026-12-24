@@ -1,0 +1,16 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.epl9-1101
+  title: E-PL9 firmware 1.1, build 1101
+  summary: Stock update file OLY_E_133_1101_0000_0000.BIN.
+  source_refs:
+  - source.epl9-lab.findings
+  topics:
+  - platform
+  last_reviewed: '2026-12-24'
+  camera_id: camera.epl9
+  version: '1.1'
+  internal_build: '1101'
+  container_sha256: aefab05396c43ecba0551b94a5d31f7e52350c18d6f4bf1d02d75761108e6028
+  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.

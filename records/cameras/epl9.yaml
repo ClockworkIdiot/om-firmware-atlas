@@ -1,0 +1,23 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.epl9
+  title: Olympus PEN E-PL9
+  summary: 'E133: two research projects for firmware 1.1. One of them found that its camera refuses updates from an SD card,
+    so nothing can be installed yet.'
+  source_refs:
+  - source.epl9-lab.readme
+  - source.caduceus-epl9.summary
+  topics: []
+  last_reviewed: '2026-12-24'
+  aliases:
+  - E-PL9
+  - EPL9
+  - PEN Lite E-PL9
+  - E133
+  model_codes:
+  - E133
+  project_ids:
+  - project.epl9-lab
+  - project.caduceus-epl9
+  coverage: initial-review

@@ -8,11 +8,12 @@ Exact ID: `camera.em10-iii`. Codes: E130. [Human status view](../../../views/cam
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-iii.yaml](../../../records/cameras/em10-iii.yaml) | Identity and aliases | 499 | ~125 |
+| [em10-iii.yaml](../../../records/cameras/em10-iii.yaml) | Identity and aliases | 531 | ~133 |
 | [em10-iii-1200.yaml](../../../records/firmware/em10-iii/em10-iii-1200.yaml) | E-M10 III firmware 1.2, build 1200 | 546 | ~137 |
 
 ## Existing project homes
 
 - [E-M10 Mark III battery icon fix](../projects/em10-iii-battery-icon.md): Hides the full-battery icon on the E-M10 Mark III on 1.2, for clean video over HDMI.
+- [OMD Add-on Firmware](../projects/omd-add-on-firmware.md): Two experimental tone changes for the E-M10 Mark III on 1.2, a first step to bringing om10mi-mods looks to it.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

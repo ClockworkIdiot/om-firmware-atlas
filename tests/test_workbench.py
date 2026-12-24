@@ -376,9 +376,9 @@ class MentionScopeTests(unittest.TestCase):
 
     def test_path_names_the_body(self):
         for path, camera in (('fw/om5ii/layout.ld', 'camera.om5-ii'), ('fw/om5/layout.ld', 'camera.om5'),
-                             ('src/om5m2/fw.ld', 'camera.om5-ii'), ('maps/E133.json', '')):
+                             ('src/om5m2/fw.ld', 'camera.om5-ii'), ('maps/E199.json', '')):
             self.assertEqual(self.scan('0x60000001', path), [('0x60000001', camera, 'camera')], path)
-        self.assertEqual(self.scan('0x60000001', 'E133.md', ['camera.om3']), [('0x60000001', 'camera.om3', 'camera')])
+        self.assertEqual(self.scan('0x60000001', 'E199.md', ['camera.om3']), [('0x60000001', 'camera.om3', 'camera')])
 
     def test_long_lines_show_the_address(self):
         line = 'x' * 5000 + ' 0x60000001 ' + 'y' * 5000
@@ -401,8 +401,8 @@ class AddressMapTests(WorkspaceCase):
     name: 'E-P7', bin: 'OLY_E_142_1100_0000_0000.BIN', version: '1.1',
     image_base: 0x60020020,
   },
-  E133: {
-    name: 'E-PL9', bin: 'OLY_E_133_1100_0000_0000.BIN', version: '1.1',
+  E199: {
+    name: 'made up', bin: 'OLY_E_199_1100_0000_0000.BIN', version: '1.1',
     image_base: 0x60021020,
   },
 };
@@ -414,7 +414,7 @@ class AddressMapTests(WorkspaceCase):
   E142: {
     0x50000100: 0x50000400,
   },
-  E133: {
+  E199: {
     0x50000100: 0x50000500,
   },
 };
@@ -440,7 +440,7 @@ export const FACTS = {
         rows = {(m, hex(ref), hex(a)) for m, ref, a in self.db.execute('SELECT model, ref, address FROM address_map')}
         self.assertEqual(rows, {
             ('E147', '0x60021120', '0x60021220'), ('E147', '0xa0000000', '0xa0000010'),
-            ('E142', '0x60021120', '0x60020420'), ('E133', '0x60021120', '0x60021520'),
+            ('E142', '0x60021120', '0x60020420'), ('E199', '0x60021120', '0x60021520'),
             ('E143', '0x60021120', '0x60021120'), ('E143', '0xa0000000', '0xa0000000')})
 
     def test_map_answers_without_an_analysis(self):

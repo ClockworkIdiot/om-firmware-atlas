@@ -1,0 +1,45 @@
+schema_version: 1
+records:
+- type: project
+  id: project.olyom-isp-bench
+  title: olyom ISP bench
+  summary: A browser page that shows how the PEN-F and close relatives turn RAW data into a picture, step by step, mainly
+    for sharpening.
+  source_refs:
+  - source.olyom-isp-bench.readme
+  topics:
+  - colour
+  - emulation
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/SmilingChaosCloud/olyom-isp-bench
+  kind: tool
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/SmilingChaosCloud/olyom-isp-bench/issues
+  related_projects:
+  - project.om-emu
+  - project.oly-fw-analysis
+  - project.caduceus-ep7
+  status_summary: The author focuses on sharpening and calls the colour and tone steps approximate. The newest commit is
+    from 2026-11-15.
+  tagline: See what each step of the camera's image processing does.
+  description:
+  - Load a small crop of RAW data, move the sliders and watch each stage change the picture. Dots show which values the
+    real firmware can reach.
+  - You can add your own official PEN-F 3.1 file to use the camera's own settings. The page runs on your computer.
+  maintainers:
+  - label: SmilingChaosCloud
+    url: https://github.com/SmilingChaosCloud
+  links:
+  - label: Open the bench
+    url: https://smilingchaoscloud.github.io/olyom-isp-bench/
+  features:
+  - name: Image processing bench
+    summary: Each stage with sliders, in your browser.
+    camera_ids:
+    - camera.pen-f
+    status: released
+    themes:
+    - own-looks
+    source_ref: source.olyom-isp-bench.readme

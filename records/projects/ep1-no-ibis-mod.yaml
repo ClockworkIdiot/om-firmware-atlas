@@ -1,0 +1,49 @@
+schema_version: 1
+records:
+- type: project
+  id: project.ep1-no-ibis-mod
+  title: E-P1 no-IBIS mod
+  summary: Starts a PEN E-P1 on 1.4 with the stabiliser off, for bodies where it is broken and a red icon keeps blinking.
+  source_refs:
+  - source.ep1-no-ibis-mod.readme
+  topics:
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/MrJoshMurray/ep1-no-ibis-mod
+  kind: mod
+  camera_ids:
+  - camera.ep1
+  contribution_home: https://github.com/MrJoshMurray/ep1-no-ibis-mod/issues
+  related_projects:
+  - project.ep1-film-mod
+  - project.pen-ep-mods
+  status_summary: Tested on one E-P1, at start-up only. Shooting functions and going back to stock were not tested. The
+    newest commit is from 2026-12-04.
+  install_guides:
+  - camera_id: camera.ep1
+    firmware_id: firmware.ep1-1402
+    url: https://github.com/MrJoshMurray/ep1-no-ibis-mod/blob/main/README.md#build
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. You add your own official 1.4 file.
+    going_back: No tested way back. The author expects the official 1.4 file to install the same way, but has not tried
+      it.
+    going_back_url: https://github.com/MrJoshMurray/ep1-no-ibis-mod/blob/main/README.md#going-back
+    checked_on: '2026-12-24'
+  tagline: Stops the blinking stabiliser warning on a worn PEN E-P1.
+  description:
+  - Many E-P1 bodies have a broken stabiliser and show a blinking red icon all the time. This change starts the camera with
+    the stabiliser off, so the icon goes away.
+  - It does not repair the stabiliser. Nothing else changes, except that the Firmware screen shows BODY 1.5.
+  - The pen-ep-mods project offers a similar fix together with more features.
+  maintainers:
+  - label: MrJoshMurray
+    url: https://github.com/MrJoshMurray
+  features:
+  - name: Starts with the stabiliser off
+    summary: The red warning no longer blinks on a body with a broken stabiliser.
+    camera_ids:
+    - camera.ep1
+    status: testing
+    themes:
+    - stabilisation
+    source_ref: source.ep1-no-ibis-mod.readme

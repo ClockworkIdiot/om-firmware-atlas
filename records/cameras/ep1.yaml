@@ -19,4 +19,6 @@ records:
   project_ids:
   - project.pen-ep-mods
   - project.nostalgia-om
+  - project.ep1-film-mod
+  - project.ep1-no-ibis-mod
   coverage: initial-review

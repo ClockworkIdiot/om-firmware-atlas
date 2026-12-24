@@ -10,6 +10,9 @@ Model E126
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -40,6 +43,25 @@ No release is published, so you build this yourself.
 </div>
 
 [Full project details](../projects/epl8-film-simulations.md#for-epl8)
+
+### fenykl { #fenykl }
+
+A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II, with a PEN E-PL8 port.
+
+- **PEN E-PL8 port.** The loader, focus distance, depth of field and a slowest shutter speed for Auto ISO on the E-PL8, in a fork by rafaelfrancisco-dev. Tested on one camera. The focus meter has not run there yet.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/rafaelfrancisco-dev/fenykl/blob/epl8/README.md#how-to-install-on-the-pen-e-pl8){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **For experienced users: build it yourself in a terminal.** Linux, a terminal, your own copy of the official 1.1 file and about 3.5 GB of build tools. This port was tested on one camera.
+- **Going back to stock.** The guide has you install the official 1.1 file first, to check that updating works. The same steps bring it back.
+
+</div>
+
+[Full project details](../projects/fenykl.md#for-epl8)
 
 
 ## Going back, and getting help { #help }
@@ -72,6 +94,7 @@ Stock update file OLY_E_126_1100_0000_0000.BIN.
 ## Projects and repositories
 
 - [E-PL8 film simulations](../projects/epl8-film-simulations.md#for-epl8) · [Repository or project home](https://github.com/myxro/Olympus-E-PL8-firmware-modifying)
+- [fenykl](../projects/fenykl.md#for-epl8) · [Repository or project home](https://github.com/atx/fenykl)
 
 ## Sources and record
 

@@ -8,6 +8,8 @@ records:
   - source.omcap.readme
   - source.omcap.setup
   - source.omcap.features
+  - source.omcap.mk2
+  - source.omcap.mk2-readme
   topics:
   - interfaces
   - capture
@@ -18,6 +20,7 @@ records:
   camera_ids:
   - camera.em1
   - camera.pen-f
+  - camera.em1-ii
   contribution_home: https://github.com/HolmHaensel/omcap/issues
   related_projects:
   - project.em1-fwmod
@@ -72,3 +75,11 @@ records:
     status: released
     themes: [computer]
     source_ref: source.omcap.readme
+  - name: E-M1 Mark II support
+    summary: Remote control over Wi-Fi and USB for the E-M1 Mark II, with a new screen design, in a fork by bobczan.
+    camera_ids:
+    - camera.em1-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.omcap.mk2-readme

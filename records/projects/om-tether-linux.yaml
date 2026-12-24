@@ -1,0 +1,59 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-tether-linux
+  title: omtether for Linux
+  summary: Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software.
+  source_refs:
+  - source.om-tether-linux.readme
+  - source.om-tether-linux.status
+  - source.om-tether-linux.protocol
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/n0p/om-tether
+  kind: tool
+  camera_ids:
+  - camera.om1-ii
+  contribution_home: https://github.com/n0p/om-tether/issues
+  related_projects:
+  - project.om-usb
+  - project.om-tether-browser
+  - project.nina-omcamera
+  status_summary: Measured with an OM-1 Mark II on firmware 1.0. Version 0.5.0 beta 2 is from 2026-11-09. The status page
+    lists known limits, such as remote control that works once after each start.
+  tagline: An OM Capture replacement for Linux.
+  description:
+  - Photos arrive on your computer as you take them, over Wi-Fi or USB. There is a desktop window, a sequence mode for astronomy
+    and a bridge that lets darktable and other programs use the camera.
+  - It works with the official firmware and changes nothing in the camera.
+  maintainers:
+  - label: n0p
+    url: https://github.com/n0p
+  features:
+  - name: Automatic download
+    summary: Saves each photo as you take it.
+    camera_ids:
+    - camera.om1-ii
+    status: beta
+    themes:
+    - computer
+    source_ref: source.om-tether-linux.status
+  - name: Sequences for astronomy
+    summary: Intervals, bulb and a link to KStars and Ekos.
+    camera_ids:
+    - camera.om1-ii
+    status: beta
+    themes:
+    - computer
+    source_ref: source.om-tether-linux.readme
+  - name: Bridge for darktable
+    summary: Makes the camera visible to programs that use libgphoto2.
+    camera_ids:
+    - camera.om1-ii
+    status: beta
+    themes:
+    - computer
+    source_ref: source.om-tether-linux.readme

@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.sp550uz-re.readme
+  title: SP-550UZ knowledge base overview
+  summary: Hardware table, scope, query tool and safety rules.
+  source_kind: github-file
+  repo_id: repo.pixel-meister-olympus-sp550uz-re
+  path: README.md
+  commit: 6302a955a3fe7879d9e6c7d6a30705c6921faf23
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.sp550uz-re.manual
+  title: SP-550UZ processor reference
+  summary: Registers, memory map and accelerator recipes.
+  source_kind: github-file
+  repo_id: repo.pixel-meister-olympus-sp550uz-re
+  path: docs/COACH8P_PRM.md
+  commit: 6302a955a3fe7879d9e6c7d6a30705c6921faf23
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.sp550uz-re.teardown
+  title: SP-550UZ teardown
+  summary: Chips and boards found inside the camera.
+  source_kind: github-file
+  repo_id: repo.pixel-meister-olympus-sp550uz-re
+  path: docs/hardware/teardown.md
+  commit: 6302a955a3fe7879d9e6c7d6a30705c6921faf23
+  last_reviewed: '2026-12-24'

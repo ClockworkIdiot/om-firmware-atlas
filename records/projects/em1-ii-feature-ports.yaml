@@ -1,0 +1,63 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em1-ii-feature-ports
+  title: E-M1 Mark II feature ports
+  summary: Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never
+    tried on a camera.
+  source_refs:
+  - source.em1-ii-feature-ports.report
+  - source.em1-ii-feature-ports.em10-ii
+  topics:
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/kylemsguy/oly_fw_analysis
+  kind: research
+  camera_ids:
+  - camera.em1-ii
+  - camera.em10-ii
+  contribution_home: https://github.com/kylemsguy/oly_fw_analysis/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.em1-ii-final-mod
+  - project.em12-firmware
+  status_summary: Static analysis only, from 2026-10-20. Not tested on a camera.
+  tagline: Older E-M1 Mark II changes, explained and moved to firmware 3.7.
+  description:
+  - An older modified 3.6 firmware removed two limits. This work explains both changes, finds the same places in 3.7 and
+    adds a third that skips the lens check for Pro Capture L.
+  - Separate notes explain the recording limit change in an old E-M10 Mark II 1.4 modification.
+  - The build tool checks everything it can on a computer. The report says that no camera, lens or long recording was tested.
+  maintainers:
+  - label: kylemsguy
+    url: https://github.com/kylemsguy
+  links:
+  - label: The branch with this work
+    url: https://github.com/kylemsguy/oly_fw_analysis/tree/feat/em1ii-pro-capture-l
+  features:
+  - name: Focus stacking with any lens
+    summary: Skips the approved lens check.
+    camera_ids:
+    - camera.em1-ii
+    status: research
+    themes:
+    - focus-stacking
+    source_ref: source.em1-ii-feature-ports.report
+  - name: Pro Capture L with any lens
+    summary: Skips the lens check, on 3.7 only.
+    camera_ids:
+    - camera.em1-ii
+    status: research
+    themes:
+    - bursts
+    source_ref: source.em1-ii-feature-ports.report
+  - name: No recording limit
+    summary: Explains the change on both cameras.
+    camera_ids:
+    - camera.em1-ii
+    - camera.em10-ii
+    status: research
+    themes:
+    - video
+    source_ref: source.em1-ii-feature-ports.report

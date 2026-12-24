@@ -3,7 +3,7 @@ records:
 - type: camera
   id: camera.epl3
   title: Olympus PEN E-PL3
-  summary: 'E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies.'
+  summary: 'E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies.'
   source_refs:
   - source.fovea.readme
   - source.fovea.firmware
@@ -19,4 +19,5 @@ records:
   project_ids:
   - project.fovea
   - project.epl3-research
+  - project.fovea-film
   coverage: initial-review

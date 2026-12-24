@@ -1,0 +1,14 @@
+schema_version: 1
+records:
+- type: release
+  id: release.oly-remote.v1.0-build25
+  project_id: project.oly-remote
+  tag: v1.0-build25
+  title: Oly Remote 1.0 build 25
+  date: '2026-12-20'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Fixes the zoom control
+  - A message during long exposures
+  source_ref: source.oly-remote.readme

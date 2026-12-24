@@ -10,7 +10,7 @@ Model E068
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om)
+On this page: [pen-ep-mods](#pen-ep-mods) · [Nostalgia-OM](#nostalgia-om) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -75,6 +75,49 @@ Pre-release. The OM-3 and E-P1 files are not interchangeable: use only the one m
 
 </section>
 
+## In development { #in-development }
+
+### E-P1 Film Simulation Mod { #ep1-film-mod }
+
+Film looks for the first PEN, in live view, photos and movies.
+
+- **Six looks on the ART dial.** Leica M, Pro-Mist, Orange & Teal, Everything, Tri-X 400 and Cine 800 replace the Art Filters.
+- **Looks in Picture Mode.** Everything, Orange & Teal and Leica M in the Vivid, Muted and Monotone slots.
+- **Starts with the stabiliser off.** For bodies with a broken stabiliser.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/MrJoshMurray/ep1-film-mod/blob/main/README.md#building-the-firmware){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. On a Mac you can double-click the builder. You add your own official 1.4 file.
+- **Going back to stock.** Keep the official 1.4 file. The project shows no tested way to recover a camera that stops working.
+
+</div>
+
+[Full project details](../projects/ep1-film-mod.md#for-ep1)
+
+### E-P1 no-IBIS mod { #ep1-no-ibis-mod }
+
+Stops the blinking stabiliser warning on a worn PEN E-P1.
+
+- **Starts with the stabiliser off.** The red warning no longer blinks on a body with a broken stabiliser.
+
+No release is published, so you build this yourself.
+
+[Install guide](https://github.com/MrJoshMurray/ep1-no-ibis-mod/blob/main/README.md#build){ .btn .btn-ghost }
+
+<div class="install-facts" markdown="1">
+
+- **Some setup: install a tool or find a file first.** A computer with Python installed, a charged battery and an SD card. You add your own official 1.4 file.
+- **Going back to stock.** No tested way back. The author expects the official 1.4 file to install the same way, but has not tried it. [Steps for going back](https://github.com/MrJoshMurray/ep1-no-ibis-mod/blob/main/README.md#going-back)
+
+</div>
+
+[Full project details](../projects/ep1-no-ibis-mod.md#for-ep1)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -107,6 +150,8 @@ Stock update file OLY_E_068_1402_0000_0000.BIN.
 
 - [pen-ep-mods](../projects/pen-ep-mods.md#for-ep1) · [Repository or project home](https://github.com/Ilia/pen-ep-mods)
 - [Nostalgia-OM](../projects/nostalgia-om.md#for-ep1) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
+- [E-P1 Film Simulation Mod](../projects/ep1-film-mod.md#for-ep1) · [Repository or project home](https://github.com/MrJoshMurray/ep1-film-mod)
+- [E-P1 no-IBIS mod](../projects/ep1-no-ibis-mod.md#for-ep1) · [Repository or project home](https://github.com/MrJoshMurray/ep1-no-ibis-mod)
 
 ## Sources and record
 

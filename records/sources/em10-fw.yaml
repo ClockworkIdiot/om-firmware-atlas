@@ -45,3 +45,12 @@ records:
   path: notes/plugins.md
   commit: 6adb3bef36239859ae3fcd94b0dbb7db6de6ffa1
   last_reviewed: '2026-12-23'
+- type: source
+  id: source.em10-fw.zh
+  title: em10-fw with Chinese plugins
+  summary: What the fork by CoralHymn changes and how to build it on Windows.
+  source_kind: github-file
+  repo_id: repo.coralhymn-em10-fw-zh
+  path: README_EN.md
+  commit: e37db8d1358f887b66f698de2d95ea0d19922374
+  last_reviewed: '2026-12-24'

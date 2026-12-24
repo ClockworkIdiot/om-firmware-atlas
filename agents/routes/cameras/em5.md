@@ -2,17 +2,18 @@
 
 # Olympus OM-D E-M5
 
-E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam.
+E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and a fix for bodies that switch off when the shutter fails.
 
 Exact ID: `camera.em5`. Codes: E097. [Human status view](../../../views/cameras/em5.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em5.yaml](../../../records/cameras/em5.yaml) | Identity and aliases | 428 | ~107 |
+| [em5.yaml](../../../records/cameras/em5.yaml) | Identity and aliases | 517 | ~130 |
 | [em5-2300.yaml](../../../records/firmware/em5/em5-2300.yaml) | OM-D E-M5 firmware 2.3 | 537 | ~135 |
 
 ## Existing project homes
 
 - [Mark One](../projects/mark-one.md): A Mac app and firmware change that turn the original E-M5 into a webcam over one USB cable.
+- [E-M5 shutter fault fix](../projects/em5-shutter-fix.md): Keeps an original E-M5 on 2.3 shooting when a dead front shutter curtain makes it switch off after every photo.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

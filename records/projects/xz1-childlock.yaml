@@ -1,0 +1,59 @@
+schema_version: 1
+records:
+- type: project
+  id: project.xz1-childlock
+  title: XZ-1 child lock
+  summary: Locks the XZ-1 compact on 1.5 to iAUTO with only the shutter, zoom, power and Movie buttons, until you enter
+    a secret sequence.
+  source_refs:
+  - source.xz1-childlock.readme
+  - source.xz1-childlock.guide
+  - source.xz1-childlock.update
+  topics:
+  - interfaces
+  - patching
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/xx25/xz1-childlock
+  kind: mod
+  camera_ids:
+  - camera.xz1
+  contribution_home: https://github.com/xx25/xz1-childlock/issues
+  related_projects: []
+  status_summary: The author installed it on one XZ-1, where it works. Going back to stock has not been tried on a camera.
+    The repository was published on 2026-12-20.
+  tagline: Hand your XZ-1 to a small child without losing your settings.
+  description:
+  - Children love turning the dial and pressing everything. With the lock on, the camera always starts in iAUTO and ignores
+    the menus and the mode dial. MENU, MENU, OK, OK, MENU unlocks it.
+  - The same repository explains how to download and install official Olympus firmware from Linux, without Windows or a
+    Mac.
+  - Building it takes real work. You compile a toolchain and find some firmware addresses yourself, because the project
+    does not publish them.
+  maintainers:
+  - label: xx25
+    url: https://github.com/xx25
+  links:
+  - label: User guide
+    url: https://github.com/xx25/xz1-childlock/blob/main/docs/child-lock.md
+  - label: Official updates from Linux
+    url: https://github.com/xx25/xz1-childlock/blob/main/docs/firmware-update-linux.md
+  camera_notes:
+  - camera_id: camera.xz1
+    note: Its author installed it on one camera. You have to build it and find some addresses yourself; the user guide
+      is linked on the project page.
+  features:
+  - name: Child lock
+    summary: Starts in iAUTO and ignores every control except shutter, zoom, power and Movie.
+    camera_ids:
+    - camera.xz1
+    status: testing
+    themes:
+    - controls
+    source_ref: source.xz1-childlock.guide
+  - name: Official updates from Linux
+    summary: A script and steps to install official firmware without Windows or a Mac.
+    camera_ids:
+    - camera.xz1
+    status: released
+    source_ref: source.xz1-childlock.update

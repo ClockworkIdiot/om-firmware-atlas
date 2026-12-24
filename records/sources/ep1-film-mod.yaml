@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.ep1-film-mod.readme
+  title: 'E-P1 Film Simulation Mod: overview and install'
+  summary: The looks, sample photos, build and install steps and the contrast warning.
+  source_kind: github-file
+  repo_id: repo.mrjoshmurray-ep1-film-mod
+  path: README.md
+  commit: d61aa4b2a302f6c5d7293abd5354eada2e9e2dd6
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.ep1-film-mod.platform
+  title: E-P1 image processing notes
+  summary: Developer notes on tone curves, colour wheels and overlays in the E-P1 firmware.
+  source_kind: github-file
+  repo_id: repo.mrjoshmurray-ep1-film-mod
+  path: docs/dev/ep1-truepic-iv-architecture.md
+  commit: d61aa4b2a302f6c5d7293abd5354eada2e9e2dd6
+  last_reviewed: '2026-12-24'

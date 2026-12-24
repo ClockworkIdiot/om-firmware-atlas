@@ -20,6 +20,7 @@ nav:
   - Mods:
       - Gallery: views/mods/index.md
       - Browse by feature: views/mods/features.md
+      - Apps, no firmware change: views/mods/apps.md
   - Research:
       - Start here: research.md
       - "What's new": views/whats-new.md

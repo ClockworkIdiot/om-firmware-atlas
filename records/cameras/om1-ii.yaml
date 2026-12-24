@@ -21,4 +21,6 @@ records:
   - project.om-emu
   - project.manual-update
   - project.om-startrack
+  - project.om-tether-linux
+  - project.nina-omcamera
   coverage: discovery-only

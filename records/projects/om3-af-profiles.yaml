@@ -1,0 +1,46 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om3-af-profiles
+  title: OM-3 autofocus profiles
+  summary: A design for a separate focus area on the AF-ON button of the OM-3 on 1.1, tested in an emulator only.
+  source_refs:
+  - source.om3-af-profiles.af
+  - source.om3-af-profiles.subject
+  topics:
+  - capture
+  - interfaces
+  last_reviewed: '2026-12-24'
+  url: https://github.com/tsmkirby/oly_fw_analysis
+  kind: research
+  camera_ids:
+  - camera.om3
+  contribution_home: https://github.com/tsmkirby/oly_fw_analysis/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.caduceus-om3
+  - project.om-emu
+  status_summary: Emulator research, last changed on 2026-12-06. No installable file exists.
+  tagline: One focus area for the shutter button, another for AF-ON.
+  description:
+  - Half-pressing would keep your normal focus target, while AF-ON would use its own area, size and position. The arrow
+    pad could move that point while you hold AF-ON.
+  - 'The notes also describe what the stock camera already does: its AF Button menu decides whether AF-ON follows a detected
+    subject.'
+  - There is nothing to install. The author's own verdict is that it is not ready for a camera.
+  maintainers:
+  - label: tsmkirby
+    url: https://github.com/tsmkirby
+  links:
+  - label: The branch with this work
+    url: https://github.com/tsmkirby/oly_fw_analysis/tree/research/om3-af-profiles
+  features:
+  - name: Separate AF-ON area
+    summary: Its own area, size and position, in an emulator only.
+    camera_ids:
+    - camera.om3
+    status: research
+    themes:
+    - controls
+    - subject-detection
+    source_ref: source.om3-af-profiles.af

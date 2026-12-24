@@ -2,7 +2,7 @@
 
 # Research tools and notes
 
-Emulators, analysis tools and firmware notes to build on. Each is run by its own maintainers.
+Emulators, analysis tools and firmware notes to build on. Each is run by its own maintainers. Looking for a remote control or photo transfer? See [apps for your camera](../mods/apps.md).
 
 <div class="project-grid" markdown="1">
 
@@ -54,6 +54,20 @@ Tool
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN-F" markdown="1">
+
+[olyom ISP bench](../projects/olyom-isp-bench.md){ .card-title }
+
+See what each step of the camera's image processing does.
+
+For: PEN-F
+{ .card-cameras }
+
+Tool
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-D E-M10 (Mark I)" markdown="1">
 
 [em10-fw](../projects/em10-fw.md){ .card-title }
@@ -61,6 +75,20 @@ Tool
 A deep look inside the original OM-D E-M10, with plugins that load from the SD card.
 
 For: OM-D E-M10 (Mark I)
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="SP-550UZ" markdown="1">
+
+[SP-550UZ knowledge base](../projects/sp550uz-re.md){ .card-title }
+
+Reference manual for the chip inside the SP-550UZ.
+
+For: SP-550UZ
 { .card-cameras }
 
 Research
@@ -82,6 +110,17 @@ Latest: alpha-20261017 (pre-release), 18 Oct 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="" markdown="1">
+
+[ORF clean-room decoder](../projects/orf-cleanroom.md){ .card-title }
+
+Working out how compressed ORF files are packed.
+
+Reference
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-5|OM-5 Mark II|OM-3|PEN E-P7|PEN-F|OM-D E-M10 Mark IV|OM-D E-M10 Mark II|OM-D E-M1 Mark III|OM-D E-M5 Mark III" markdown="1">
 
 [OM-Emu](../projects/om-emu.md){ .card-title }
@@ -96,6 +135,20 @@ Emulator
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="OM-5" markdown="1">
+
+[OM-5 research notes](../projects/om5-research-notes.md){ .card-title }
+
+How the OM-5 talks to lenses and keeps the picture steady.
+
+For: OM-5
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="OM-5 Mark II" markdown="1">
 
 [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md){ .card-title }
@@ -106,6 +159,31 @@ For: OM-5 Mark II
 { .card-cameras }
 
 Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-3" markdown="1">
+
+[OM-3 autofocus profiles](../projects/om3-af-profiles.md){ .card-title }
+
+One focus area for the shutter button, another for AF-ON.
+
+For: OM-3
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="" markdown="1">
+
+[OM Firmware Index](../projects/om-firmware-index.md){ .card-title }
+
+Look up the newest official firmware and model code of almost any Olympus camera.
+
+Reference
 { .card-meta }
 
 </div>
@@ -152,6 +230,20 @@ Latest: v0.0.1-dev (pre-release), 20 Dec 2026
 
 </div>
 
+<div class="project-card" data-filter-item data-camera="PEN E-PL9" markdown="1">
+
+[E-PL9 Lab](../projects/epl9-lab.md){ .card-title }
+
+Finding a way to film looks on the PEN E-PL9.
+
+For: PEN E-PL9
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
 <div class="project-card" data-filter-item data-camera="PEN E-PL3" markdown="1">
 
 [E-PL3 firmware research](../projects/epl3-research.md){ .card-title }
@@ -159,6 +251,34 @@ Latest: v0.0.1-dev (pre-release), 20 Dec 2026
 A reference map of the PEN E-PL3 firmware that anyone can check.
 
 For: PEN E-PL3
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-P5" markdown="1">
+
+[E-P5 film simulation research](../projects/ep5-fw-reverse.md){ .card-title }
+
+The first public firmware work on the PEN E-P5.
+
+For: PEN E-P5
+{ .card-cameras }
+
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="OM-D E-M5 Mark II" markdown="1">
+
+[E-M5 Mark II colour research](../projects/em5ii-fw.md){ .card-title }
+
+The PEN-F colour wheel, hidden in the E-M5 Mark II.
+
+For: OM-D E-M5 Mark II
 { .card-cameras }
 
 Research
@@ -180,16 +300,30 @@ Research
 
 </div>
 
-<div class="project-card" data-filter-item data-camera="OM-D E-M1|PEN-F" markdown="1">
+<div class="project-card" data-filter-item data-camera="OM-D E-M1 Mark II|OM-D E-M10 Mark II" markdown="1">
 
-[E-M1 Capture (omcap)](../projects/omcap.md){ .card-title }
+[E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md){ .card-title }
 
-Control the original E-M1 from your computer, with no firmware change.
+Older E-M1 Mark II changes, explained and moved to firmware 3.7.
 
-For: OM-D E-M1, PEN-F
+For: OM-D E-M1 Mark II, OM-D E-M10 Mark II
 { .card-cameras }
 
-Latest: v0.11.0, 16 Dec 2026
+Research
+{ .card-meta }
+
+</div>
+
+<div class="project-card" data-filter-item data-camera="PEN E-PL9" markdown="1">
+
+[Caduceus for E-PL9](../projects/caduceus-epl9.md){ .card-title }
+
+Why Caduceus looks cannot be installed on the PEN E-PL9 yet.
+
+For: PEN E-PL9
+{ .card-cameras }
+
+Research
 { .card-meta }
 
 </div>

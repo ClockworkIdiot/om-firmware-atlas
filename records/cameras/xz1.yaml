@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.xz1
+  title: Olympus XZ-1
+  summary: 'E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera.'
+  source_refs:
+  - source.xz1-childlock.readme
+  topics: []
+  last_reviewed: '2026-12-24'
+  aliases:
+  - XZ-1
+  - XZ1
+  - E071
+  model_codes:
+  - E071
+  project_ids:
+  - project.xz1-childlock
+  coverage: initial-review

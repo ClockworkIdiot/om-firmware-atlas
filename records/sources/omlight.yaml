@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.omlight.readme
+  title: OMLight overview
+  summary: Features, tested camera, requirements and permissions, in Japanese.
+  source_kind: github-file
+  repo_id: repo.nico2525nn-omlight
+  path: README.md
+  commit: 93e2ca6a3ce7c5f9d077b3a720d3e3767e6bc21d
+  last_reviewed: '2026-12-24'

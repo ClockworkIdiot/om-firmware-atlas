@@ -1,0 +1,17 @@
+schema_version: 1
+records:
+- type: firmware
+  id: firmware.ep5-1800
+  title: E-P5 firmware 1.8, build 1800
+  summary: Stock update file OLY_E_108_1800_0000_0000.BIN.
+  source_refs:
+  - source.ep5-fw-reverse.inspect
+  - source.ep5-fw-reverse.colour
+  topics:
+  - platform
+  last_reviewed: '2026-12-24'
+  camera_id: camera.ep5
+  version: '1.8'
+  internal_build: '1800'
+  container_sha256: cc59a4e13b3bf6c46405bd396975cb9c93a7634b7a4a36822259b1fc498b5cfd
+  identity_note: SHA-256 of the stock file as published by the cited project. Not hashed by the Atlas.

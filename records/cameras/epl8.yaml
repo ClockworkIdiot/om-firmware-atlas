@@ -3,7 +3,7 @@ records:
 - type: camera
   id: camera.epl8
   title: Olympus PEN E-PL8
-  summary: 'E126: film looks and film-style effects in the Art Filter slots for firmware 1.1.'
+  summary: 'E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.'
   source_refs:
   - source.epl8film.readme
   topics: []
@@ -17,4 +17,5 @@ records:
   - E126
   project_ids:
   - project.epl8-film-simulations
+  - project.fenykl
   coverage: initial-review

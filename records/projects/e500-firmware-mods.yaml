@@ -1,0 +1,60 @@
+schema_version: 1
+records:
+- type: project
+  id: project.e500-firmware-mods
+  title: E-500 bracketing mod
+  summary: Long exposure brackets of 13 to 37 frames for the 2005 E-500 SLR on 1.3, and bursts that continue past a full
+    buffer.
+  source_refs:
+  - source.e500-firmware-mods.readme
+  - source.e500-firmware-mods.build
+  - source.e500-firmware-mods.safety
+  topics:
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/KingArthur10/Olympus_E-500
+  kind: mod
+  camera_ids:
+  - camera.e500
+  contribution_home: https://github.com/KingArthur10/Olympus_E-500/issues
+  related_projects: []
+  status_summary: Installed and used on one E-500, the author's, since 2026-11-19. Nobody knows a way to recover an E-500
+    after a failed update.
+  tagline: HDR brackets of up to 37 frames, shot by the E-500 itself.
+  description:
+  - Six presets join the AE BKT menu, from two stops either side to six, in steps of a third of a stop. They run from dark
+    to light and skip exposures the camera cannot make.
+  - In continuous shooting the camera keeps going while you hold the button, as the buffer empties. Stock stops after about
+    four RAW photos.
+  - You make the update from your own official 1.3 file, and the program checks the result against the version the author
+    uses.
+  maintainers:
+  - label: KingArthur10
+    url: https://github.com/KingArthur10
+  links:
+  - label: Build and install guide
+    url: https://github.com/KingArthur10/Olympus_E-500/blob/main/Olympus%20E-500/README.md
+  - label: Safety notes
+    url: https://github.com/KingArthur10/Olympus_E-500/blob/main/docs/safety.md
+  camera_notes:
+  - camera_id: camera.e500
+    note: 'Its author installed it on one camera. The build and install guide is linked on the project page. Read the
+      safety notes first: no recovery is known for this camera.'
+  features:
+  - name: Long brackets
+    summary: Six presets of 13 to 37 frames, from dark to light.
+    camera_ids:
+    - camera.e500
+    status: testing
+    themes:
+    - exposure
+    source_ref: source.e500-firmware-mods.readme
+  - name: Bursts past a full buffer
+    summary: Shooting continues while you hold the button.
+    camera_ids:
+    - camera.e500
+    status: testing
+    themes:
+    - bursts
+    source_ref: source.e500-firmware-mods.readme

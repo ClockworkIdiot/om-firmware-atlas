@@ -1,0 +1,19 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.sp550uz
+  title: Olympus SP-550UZ
+  summary: A 2007 superzoom compact with a detailed hardware and firmware reference. Nothing to install.
+  source_refs:
+  - source.sp550uz-re.readme
+  topics: []
+  last_reviewed: '2026-12-24'
+  aliases:
+  - SP-550UZ
+  - SP-550 Ultra Zoom
+  - SP550UZ
+  model_codes:
+  - E321
+  project_ids:
+  - project.sp550uz-re
+  coverage: initial-review

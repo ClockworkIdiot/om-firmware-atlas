@@ -15,7 +15,7 @@ Run OM SYSTEM and Olympus camera firmware in your browser.
 **Type:** emulator · **Cameras:** [OM-5](#for-om5), [OM-5 Mark II](#for-om5-ii), [OM-3](#for-om3), [PEN E-P7](#for-ep7), [PEN-F](#for-pen-f), [OM-D E-M10 Mark IV](#for-em10-iv), [OM-D E-M10 Mark II](#for-em10-ii), [OM-D E-M1 Mark III](#for-em1-iii), [OM-D E-M5 Mark III](#for-em5-iii) · **Maintained by** [flatpanda](https://github.com/flatpanda)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 1 more</p></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Browser player</li><li>Patch overlays</li><li>Caduceus release checks</li><li>Scripted sessions and debug API</li><li>Native card file system</li><li>Lens models</li></ul><p>and 4 more</p></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -255,6 +255,33 @@ Lets an AI coding tool drive an emulated camera one step at a time: start it, pr
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Original E-M10 port (fork)** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-original-e-m10-port-fork }
+
+A branch by matozoid runs the first E-M10, a body OM-Emu itself lists as not tried.
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**E-PM2 port (fork)** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-e-pm2-port-fork }
+
+A branch by cfu288, who also runs EPM2Mod, adds the PEN E-PM2 and a model of the processor's data cache.
+
+</div>
+
+<div class="feature-card" markdown="1">
+
+**Debugger for AI tools (fork)** <span class="pill pill-in-development">In development</span>
+{ .feature-head #feature-debugger-for-ai-tools-fork }
+
+A branch by yogihybo gives the MCP server single steps, breakpoints, watchpoints and a view of the stack and tasks.
+
+</div>
+
 </div>
 
 ## Status and open questions { #research-notes }
@@ -272,5 +299,8 @@ These cameras are only the Atlas subset. Named stand-ins and harness-driven star
 - [OM-Emu overview (current)](../sources/emu.readme-current.md)
 - [OM-Emu model check on 19 November](../sources/emu.modelcheck-nov19.md)
 - [OM-Emu MCP server](../sources/emu.mcp.md)
+- [OM-Emu fork by matozoid: model survey](../sources/emu.fork-e113.md)
+- [OM-Emu fork by cfu288: E-PM2 start-up](../sources/emu.fork-e101.md)
+- [OM-Emu fork by yogihybo: debugger for AI tools](../sources/emu.fork-mcp.md)
 
 [Canonical record](../../records/projects/om-emu.yaml) · Last reviewed 23 Dec 2026.

@@ -8,7 +8,7 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 518 | ~130 |
+| [em1-ii.yaml](../../../records/cameras/em1-ii.yaml) | Identity and aliases | 597 | ~150 |
 | [em1-ii-3700.yaml](../../../records/firmware/em1-ii/em1-ii-3700.yaml) | OM-D E-M1 Mark II firmware 3.7 | 555 | ~139 |
 
 ## Existing project homes
@@ -16,6 +16,9 @@ Exact ID: `camera.em1-ii`. Codes: E125. [Human status view](../../../views/camer
 - [em1II-final-mod](../projects/em1-ii-final-mod.md): Ten menu, button and movie changes for the E-M1 Mark II on 3.7, applied to your own copy of the official file.
 - [EM12 Firmware](../projects/em12-firmware.md): Colour wheel, XPan format, eight switchable looks, shutter sounds and digital crop for the E-M1 Mark II on 3.7. In Chinese.
 - [E-M1 Mark II firmware hack](../projects/em1-ii-firmware-hack.md): em1II-final-mod with a red frame while recording, for the E-M1 Mark II on 3.7, plus two experiments based on EM12 Firmware.
+- [Caduceus for E-M1 Mark II](../projects/caduceus-em1-ii.md): Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7.
+- [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md): Stacking with any lens, no recording limit and Pro Capture L with any lens, moved to E-M1 Mark II 3.7 and never tried on a camera.
+- [E-M1 Capture (omcap)](../projects/omcap.md): Controls the original E-M1 from a computer browser over Wi-Fi or USB, on stock firmware.
 
 Compact technical reference for this camera: [reference shard](../reference/em1-ii.md).
 

@@ -143,3 +143,12 @@ records:
   last_reviewed: '2026-12-23'
   reuse_note: Attributed summary of the maintainer's release notes at the tag commit; the GitHub release page was not read
     in this review.
+- type: source
+  id: source.omkit.livegnd
+  title: OMKit Live GND module
+  summary: Setup, use, camera results and limits of the experimental module.
+  source_kind: github-file
+  repo_id: repo.sgirard84-omkit
+  path: docs/modules/livegnd/README.md
+  commit: 7440c8829eeae2ec39bcd92f4d595c1c62dbea92
+  last_reviewed: '2026-12-24'

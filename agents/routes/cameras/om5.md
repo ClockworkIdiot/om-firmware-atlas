@@ -8,7 +8,7 @@ Exact ID: `camera.om5`. Codes: E144. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om5.yaml](../../../records/cameras/om5.yaml) | Identity and aliases | 602 | ~151 |
+| [om5.yaml](../../../records/cameras/om5.yaml) | Identity and aliases | 660 | ~165 |
 | [om5-1200.yaml](../../../records/firmware/om5/om5-1200.yaml) | OM-5 firmware 1.2 | 448 | ~112 |
 
 ## Existing project homes
@@ -20,6 +20,8 @@ Exact ID: `camera.om5`. Codes: E144. [Human status view](../../../views/cameras/
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [Historical manual update research](../projects/manual-update.md): Historical SD update procedure and model naming.
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
+- [OM-5 research notes](../projects/om5-research-notes.md): Notes on lens communication, stabilisation, aperture rings, focus stacking and colour in the original OM-5 on 1.2.
+- [OM-5 USB tethering](../projects/om5-usb-tether.md): Turns on hidden USB remote control on the original OM-5 with official firmware 1.2, and copies photos and focus stacks to a laptop.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

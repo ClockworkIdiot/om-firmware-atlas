@@ -24,4 +24,6 @@ records:
   - project.om-emu
   - project.manual-update
   - project.ghidra-mn103
+  - project.om5-research-notes
+  - project.om5-usb-tether
   coverage: initial-review

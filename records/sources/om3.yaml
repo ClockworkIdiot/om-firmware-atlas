@@ -540,3 +540,12 @@ records:
   path: research/notes/2026-12-14-guide-palette-128-and-up-not-shown.md
   commit: 02f1feabcf6caede04fdabf682178aec236c6d78
   last_reviewed: '2026-12-23'
+- type: source
+  id: source.om3.buburun-fork
+  title: Caduceus for OM-3, fork by buburun
+  summary: Names the two features the fork keeps.
+  source_kind: github-file
+  repo_id: repo.buburun-caduceus-om3
+  path: README.md
+  commit: 6a337aded4a0d345d41e171bfb37633f561d3867
+  last_reviewed: '2026-12-24'

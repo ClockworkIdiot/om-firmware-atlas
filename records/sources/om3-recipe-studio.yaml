@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om3-recipe-studio.readme
+  title: OM-3 Recipe Studio overview
+  summary: Features, user guide, changes and download notes.
+  source_kind: github-file
+  repo_id: repo.roxsoulee-om3-recipe-studio
+  path: README.md
+  commit: 46258efb4c6002dc5b4427417b1f6466b13da747
+  last_reviewed: '2026-12-24'

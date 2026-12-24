@@ -100,3 +100,30 @@ records:
   path: emu/src/fw/models.mjs
   commit: 75333b9eb9158986d0d8054c1b997501914cb361
   last_reviewed: '2026-12-23'
+- type: source
+  id: source.emu.fork-e113
+  title: 'OM-Emu fork by matozoid: model survey'
+  summary: State of each camera in the fork, with the original E-M10.
+  source_kind: github-file
+  repo_id: repo.matozoid-om-emu
+  path: docs/model-survey.md
+  commit: 7d49c55441bd9e2a877cccf0f4311f34b013228f
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.emu.fork-e101
+  title: 'OM-Emu fork by cfu288: E-PM2 start-up'
+  summary: How the PEN E-PM2 starts in the emulator.
+  source_kind: github-file
+  repo_id: repo.cfu288-om-emu
+  path: docs/e101-boot-spec.md
+  commit: 39a1becf0ac264b27a4ea5963d32196719efffdb
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.emu.fork-mcp
+  title: 'OM-Emu fork by yogihybo: debugger for AI tools'
+  summary: Server code with single steps, breakpoints and watchpoints.
+  source_kind: github-file
+  repo_id: repo.yogihybo-om-emu
+  path: emu/bin/mcp.mjs
+  commit: ce2f7fb25b9ae046a36588db57ecd3ea564cab42
+  last_reviewed: '2026-12-24'

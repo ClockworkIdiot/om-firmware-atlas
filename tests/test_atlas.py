@@ -382,9 +382,16 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("names a camera outside the project", errors)
         self.assertIn("keep one install guide per camera", errors)
 
+    def test_owner_apps_are_listed_apart_from_research_tools(self):
+        pages = render(self.catalogue)
+        apps, tools = pages["views/mods/apps.md"], pages["views/research/tools.md"]
+        for name, home, other in (("olympus-wifi", apps, tools), ("omcap", apps, tools), ("ghidra-mn103", tools, apps), ("om-emu", tools, apps)):
+            self.assertIn(f"projects/{name}.md", home)
+            self.assertNotIn(f"projects/{name}.md", other)
+
     def test_camera_tested_research_is_shown_apart_from_downloads(self):
         pages = render(self.catalogue)
-        self.assertIn("No firmware release is published for this camera yet", pages["views/cameras/epl3.md"])
+        self.assertIn("No firmware release is published for this camera yet", pages["views/cameras/sp550uz.md"])
         page = pages["views/cameras/em5-iii.md"].split("{ #research-highlights }")[1].split('id="research"')[0]
         self.assertIn("**Focus stacking with any lens.**", page)
         self.assertIn("They are research, not downloads.", page)

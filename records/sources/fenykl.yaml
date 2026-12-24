@@ -165,3 +165,21 @@ records:
   last_reviewed: '2026-12-06'
   content_sha256: a1124e71e8ae9a674007865809bf54892c0f17bac157a26a051846603b48130b
   reuse_note: Linked and synthesised; public architecture explainer without firmware binaries.
+- type: source
+  id: source.fenykl.epl8-readme
+  title: 'fenykl on the PEN E-PL8: overview and install'
+  summary: What the E-PL8 port runs and its install steps.
+  source_kind: github-file
+  repo_id: repo.rafaelfrancisco-dev-fenykl
+  path: README.md
+  commit: d7296a235bf1c156b24e39e04980d680559fc0e8
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.fenykl.epl8
+  title: fenykl PEN E-PL8 port notes
+  summary: Status on the camera, memory, two-stage loading and what is untested.
+  source_kind: github-file
+  repo_id: repo.rafaelfrancisco-dev-fenykl
+  path: sdk/docs/epl8.md
+  commit: d7296a235bf1c156b24e39e04980d680559fc0e8
+  last_reviewed: '2026-12-24'

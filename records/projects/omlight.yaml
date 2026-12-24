@@ -1,0 +1,48 @@
+schema_version: 1
+records:
+- type: project
+  id: project.omlight
+  title: OMLight
+  summary: A small Android app for saving photos and shooting by remote over the camera's Wi-Fi. In Japanese.
+  source_refs:
+  - source.omlight.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/nico2525nn/omlight
+  kind: tool
+  camera_ids:
+  - camera.em5-ii
+  contribution_home: https://github.com/nico2525nn/omlight/issues
+  related_projects:
+  - project.oly-remote
+  - project.db-link
+  status_summary: Checked on an E-M5 Mark II; the author expects other models to work and asks for reports. Version 1.0.2
+    is from 2026-12-22. The page is in Japanese.
+  tagline: A lighter alternative to OI.Share on Android.
+  description:
+  - It saves photos, RAW files and movies as they are, and picks up a broken transfer where it stopped. Remote shooting
+    shows live view with exposure, ISO, white balance and a self-timer. Your phone keeps its normal internet connection.
+  - It works with the official firmware and changes nothing in the camera.
+  maintainers:
+  - label: nico2525nn
+    url: https://github.com/nico2525nn
+  features:
+  - name: Photo transfer
+    summary: Originals, in the background, resumed after a break.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.omlight.readme
+  - name: Remote shooting
+    summary: Live view with exposure, ISO, white balance and zoom.
+    camera_ids:
+    - camera.em5-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.omlight.readme

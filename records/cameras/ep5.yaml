@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.ep5
+  title: Olympus PEN E-P5
+  summary: 'E108: film look research for firmware 1.8. One early build ran on a camera; nothing is ready to install.'
+  source_refs:
+  - source.ep5-fw-reverse.readme
+  topics: []
+  last_reviewed: '2026-12-24'
+  aliases:
+  - E-P5
+  - EP5
+  - PEN E-P5
+  - E108
+  model_codes:
+  - E108
+  project_ids:
+  - project.ep5-fw-reverse
+  coverage: initial-review

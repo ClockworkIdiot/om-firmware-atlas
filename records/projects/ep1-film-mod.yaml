@@ -1,0 +1,70 @@
+schema_version: 1
+records:
+- type: project
+  id: project.ep1-film-mod
+  title: E-P1 Film Simulation Mod
+  summary: Six film looks on the ART dial and three more in Picture Mode for the PEN E-P1 on 1.4.
+  source_refs:
+  - source.ep1-film-mod.readme
+  - source.ep1-film-mod.platform
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/MrJoshMurray/ep1-film-mod
+  kind: mod
+  camera_ids:
+  - camera.ep1
+  contribution_home: https://github.com/MrJoshMurray/ep1-film-mod/issues
+  related_projects:
+  - project.ep1-no-ibis-mod
+  - project.pen-ep-mods
+  - project.nostalgia-om
+  status_summary: Marked experimental, version BODY 2.1. The page shows photos from the camera. The author knows of no public
+    way to recover an E-P1 after a failed update.
+  install_guides:
+  - camera_id: camera.ep1
+    firmware_id: firmware.ep1-1402
+    url: https://github.com/MrJoshMurray/ep1-film-mod/blob/main/README.md#building-the-firmware
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. On a Mac you can double-click the builder.
+      You add your own official 1.4 file.
+    going_back: Keep the official 1.4 file. The project shows no tested way to recover a camera that stops working.
+    checked_on: '2026-12-24'
+  tagline: Film looks for the first PEN, in live view, photos and movies.
+  description:
+  - 'All six Art Filters are replaced: two black and white looks, a soft glow, orange and teal, an everyday look and a night
+    film. Three Picture Mode slots get their own looks, so you keep full exposure control in P, A, S and M.'
+  - It also starts the camera with the stabiliser off, for E-P1 bodies where it is broken. Stabilisation stays off with
+    this mod.
+  - Leave Contrast at 0. The looks share their contrast curves, so moving it can bring up a different look.
+  maintainers:
+  - label: MrJoshMurray
+    url: https://github.com/MrJoshMurray
+  features:
+  - name: Six looks on the ART dial
+    summary: Leica M, Pro-Mist, Orange & Teal, Everything, Tri-X 400 and Cine 800 replace the Art Filters.
+    camera_ids:
+    - camera.ep1
+    status: testing
+    themes:
+    - film-looks
+    - monochrome
+    source_ref: source.ep1-film-mod.readme
+  - name: Looks in Picture Mode
+    summary: Everything, Orange & Teal and Leica M in the Vivid, Muted and Monotone slots.
+    camera_ids:
+    - camera.ep1
+    status: testing
+    themes:
+    - film-looks
+    source_ref: source.ep1-film-mod.readme
+  - name: Starts with the stabiliser off
+    summary: For bodies with a broken stabiliser.
+    camera_ids:
+    - camera.ep1
+    status: testing
+    themes:
+    - stabilisation
+    source_ref: source.ep1-film-mod.readme

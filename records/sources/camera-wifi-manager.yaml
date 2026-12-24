@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.camera-wifi-manager.readme
+  title: Camera WiFi Manager overview
+  summary: Features, supported cameras and how to connect.
+  source_kind: github-file
+  repo_id: repo.dpolarov-olympus-view-and-delete
+  path: README.md
+  commit: 400aff5f61490fdcfa80cf5b2c14cd1e29b5c1f1
+  last_reviewed: '2026-12-24'

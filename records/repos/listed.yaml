@@ -15,6 +15,20 @@ records:
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
+  id: repo.aceeedev-om-viewer
+  full_name: aceeedev/om-viewer
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.om-recipe-viewer
+- type: repo
   id: repo.adrian3-olympus-e-m10-mark-iii-battery-icon-fix
   full_name: adrian3/olympus-e-m10-mark-iii-battery-icon-fix
   listing: listed
@@ -26,6 +40,21 @@ records:
     basis: DCOLYMP/E1309999.BIN is tracked. The repository has no releases.
   project_ids:
   - project.em10-iii-battery-icon
+- type: repo
+  id: repo.aglotero-nina-plugin-omcamera
+  full_name: aglotero/NINA.Plugin.OMCamera
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.nina-omcamera
 - type: repo
   id: repo.aleph-void-ghidra-mn103-extension
   full_name: aleph-void/ghidra-mn103-extension
@@ -70,6 +99,36 @@ records:
     releases: false
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. The repository has no releases.
+- type: repo
+  id: repo.avold1-om-tether
+  full_name: avold1/om-tether
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.om-tether-browser
+- type: repo
+  id: repo.azqeurio-db-link
+  full_name: azqeurio/db_link
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.db-link
 - type: repo
   id: repo.azqeurio-om-c-firmware
   full_name: azqeurio/om-c-firmware
@@ -122,6 +181,38 @@ records:
   project_ids:
   - project.om1-color-profiles
 - type: repo
+  id: repo.bobczan-omcap
+  full_name: bobczan/omcap
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: HolmHaensel/omcap
+  project_ids:
+  - project.omcap
+- type: repo
+  id: repo.buburun-caduceus-om3
+  full_name: buburun/caduceus-om3
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: androidfanman/caduceus-om3
+  project_ids:
+  - project.caduceus-om3
+- type: repo
   id: repo.cakelesscoder-caduceus-ep7
   full_name: cakelesscoder/caduceus-ep7
   listing: listed
@@ -152,6 +243,23 @@ records:
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
 - type: repo
+  id: repo.cfu288-om-emu
+  full_name: cfu288/om-emu
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: e101
+  project_ids:
+  - project.om-emu
+- type: repo
   id: repo.citymacro-epl2-mod
   full_name: citymacro/epl2-mod
   listing: listed
@@ -178,6 +286,23 @@ records:
     releases: false
     checked_on: '2026-12-24'
     basis: Setup script downloads the official file; no update image among tracked file names. The repository has no releases.
+  project_ids:
+  - project.em10-fw
+- type: repo
+  id: repo.coralhymn-em10-fw-zh
+  full_name: CoralHymn/em10-fw-zh
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  fork_of:
+    full_name: cmdada/em10-fw
   project_ids:
   - project.em10-fw
 - type: repo
@@ -223,6 +348,19 @@ records:
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
 - type: repo
+  id: repo.dpolarov-olympus-view-and-delete
+  full_name: dpolarov/olympus-view-and-delete
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.camera-wifi-manager
+- type: repo
   id: repo.elenhinan-em1-mft-dual-is
   full_name: elenhinan/em1-mft-dual-is
   listing: listed
@@ -241,6 +379,50 @@ records:
     - README.md
     - docs/*.md
     threads: []
+- type: repo
+  id: repo.emudojo-caduceus
+  full_name: emudojo/caduceus
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Commit note says firmware images were never committed. The repository has no releases.
+  fork_of:
+    full_name: cakelesscoder/caduceus-ep7
+    branch: omdem12-implement-colors-more
+  project_ids:
+  - project.caduceus-em1-ii
+- type: repo
+  id: repo.famousmaslina-exs-harness
+  full_name: FamousMaslina/EXS-Harness
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.exspark
+- type: repo
+  id: repo.famousmaslina-exspark
+  full_name: FamousMaslina/EXSpark
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-2.0
+  screening:
+    files: true
+    releases: false
+    checked_on: '2026-12-24'
+    basis: Tracks full firmware images, including one named stock-original. No release attachment is named like camera firmware;
+      judged by name, not opened.
+  project_ids:
+  - project.exspark
 - type: repo
   id: repo.fernandezk26-camera-stuff
   full_name: fernandezk26/camera-stuff
@@ -285,6 +467,18 @@ records:
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. The repository has no releases.
 - type: repo
+  id: repo.harshmandan-em5ii-fw
+  full_name: harshmandan/em5ii-fw
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
+  project_ids:
+  - project.em5ii-fw
+- type: repo
   id: repo.hessius-caduceus-em10iv
   full_name: hessius/Caduceus-EM10IV
   listing: listed
@@ -299,6 +493,20 @@ records:
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
+- type: repo
+  id: repo.hexonmd-om5-usb-tether
+  full_name: hexonMD/om5-usb-tether
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.om5-usb-tether
 - type: repo
   id: repo.holmhaensel-em1-fwmod
   full_name: HolmHaensel/em1-fwmod
@@ -476,6 +684,51 @@ records:
   project_ids:
   - project.em12-firmware
 - type: repo
+  id: repo.joergmlpts-olympus-wifi
+  full_name: joergmlpts/olympus-wifi
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.olympus-wifi
+- type: repo
+  id: repo.juicelee999-caduceus-epl9
+  full_name: JuiceLee999/caduceus-epl9
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: cakelesscoder/caduceus-ep7
+    branch: main
+  project_ids:
+  - project.caduceus-epl9
+- type: repo
+  id: repo.kingarthur10-olympus-e-500
+  full_name: KingArthur10/Olympus_E-500
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.e500-firmware-mods
+- type: repo
   id: repo.kingoflolz-om-startrack
   full_name: kingoflolz/om-startrack
   listing: listed
@@ -498,6 +751,48 @@ records:
     - phone/**/*.md
     threads: []
 - type: repo
+  id: repo.knix6593-om-firmware-index
+  full_name: Knix6593/om-firmware-index
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says no firmware files are hosted. The repository has no releases.
+  project_ids:
+  - project.om-firmware-index
+- type: repo
+  id: repo.kterui9019-oly-fw-analysis
+  full_name: kterui9019/oly_fw_analysis
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: main
+  project_ids:
+  - project.pen-f-tone-grain
+- type: repo
+  id: repo.kylemsguy-oly-fw-analysis
+  full_name: kylemsguy/oly_fw_analysis
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: feat/em1ii-pro-capture-l
+  project_ids:
+  - project.em1-ii-feature-ports
+- type: repo
   id: repo.leanderkuehnel0-fovea
   full_name: leanderkuehnel0/fovea
   listing: listed
@@ -511,6 +806,23 @@ records:
     releases: false
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. The repository has no releases.
+- type: repo
+  id: repo.matozoid-om-emu
+  full_name: matozoid/om-emu
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: e113-port
+  project_ids:
+  - project.om-emu
 - type: repo
   id: repo.meghnus-oly-truepic-harness
   full_name: Meghnus/oly-truepic-harness
@@ -555,6 +867,34 @@ records:
   project_ids:
   - project.em10-mk1-docs
 - type: repo
+  id: repo.mrjoshmurray-ep1-film-mod
+  full_name: MrJoshMurray/ep1-film-mod
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.ep1-film-mod
+- type: repo
+  id: repo.mrjoshmurray-ep1-no-ibis-mod
+  full_name: MrJoshMurray/ep1-no-ibis-mod
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says you need your own stock file. The repository has no releases.
+  project_ids:
+  - project.ep1-no-ibis-mod
+- type: repo
   id: repo.muen-labs-em1-2-firmware-hack
   full_name: muen-labs/em1-2-firmware-hack
   listing: listed
@@ -589,6 +929,21 @@ records:
     - docs/*.md
     threads: []
 - type: repo
+  id: repo.n0p-om-tether
+  full_name: n0p/om-tether
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.om-tether-linux
+- type: repo
   id: repo.necrostaz-omkit
   full_name: necrostaz/omkit
   listing: listed
@@ -605,6 +960,21 @@ records:
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
+- type: repo
+  id: repo.nico2525nn-omlight
+  full_name: nico2525nn/omlight
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.omlight
 - type: repo
   id: repo.norcms-tg7-unlocked
   full_name: norcms/tg7-unlocked
@@ -664,6 +1034,18 @@ records:
   project_ids:
   - project.preflash-mn103
 - type: repo
+  id: repo.ofo10-fovea-film
+  full_name: ofo10/Fovea-Film
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: null
+    checked_on: '2026-12-23'
+    basis: No update image among the tracked file names; release downloads not checked
+  project_ids:
+  - project.fovea-film
+- type: repo
   id: repo.phocean-omsystem-ep7
   full_name: phocean/omsystem-ep7
   listing: listed
@@ -677,6 +1059,48 @@ records:
     releases: false
     checked_on: '2026-12-24'
     basis: No file with an update-file name in the default branch. The repository has no releases.
+- type: repo
+  id: repo.pixel-meister-olympus-sp550uz-re
+  full_name: Pixel-Meister/olympus-sp550uz-re
+  listing: listed
+  licences:
+  - covers: software and tools
+    spdx: MIT
+  - covers: documentation, photos and data
+    spdx: CC-BY-SA-4.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
+  project_ids:
+  - project.sp550uz-re
+- type: repo
+  id: repo.pongallery-omd-add-on-firmware
+  full_name: pongallery/OMD-Add-on-Firmware
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.omd-add-on-firmware
+- type: repo
+  id: repo.przestaw-om-5-firmware-patches
+  full_name: przestaw/OM-5-firmware-patches
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says Markdown commentary only. The repository has no releases.
+  project_ids:
+  - project.om5-research-notes
 - type: repo
   id: repo.r-hg-om-usb
   full_name: r-hg/om-usb
@@ -701,6 +1125,49 @@ records:
     - docs/*.md
     threads: []
 - type: repo
+  id: repo.radialmonster-orf-cleanroom
+  full_name: radialmonster/orf-cleanroom
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: CC0-1.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.orf-cleanroom
+- type: repo
+  id: repo.rafaelfrancisco-dev-fenykl
+  full_name: rafaelfrancisco-dev/fenykl
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: atx/fenykl
+    branch: epl8
+  project_ids:
+  - project.fenykl
+- type: repo
+  id: repo.remerall1-epl9-lab
+  full_name: RemeraLl1/epl9-lab
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.epl9-lab
+- type: repo
   id: repo.rezurmas-em1ii-final-mod
   full_name: Rezurmas/em1ii-final-mod
   listing: listed
@@ -723,6 +1190,36 @@ records:
     - docs/*.md
     threads: []
 - type: repo
+  id: repo.rigacciorg-oly-remote
+  full_name: RigacciOrg/oly-remote
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.oly-remote
+- type: repo
+  id: repo.roxsoulee-om3-recipe-studio
+  full_name: roxsoulee/OM3-Recipe-Studio
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: LicenseRef-proprietary
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. No release attachment is named like camera firmware; judged by
+      name, not opened.
+  project_ids:
+  - project.om3-recipe-studio
+- type: repo
   id: repo.sengokucola-nostalgia-om
   full_name: SengokuCola/Nostalgia-OM
   listing: listed
@@ -739,6 +1236,50 @@ records:
     full_name: androidfanman/caduceus-om3
   project_ids:
   - project.nostalgia-om
+- type: repo
+  id: repo.sgirard84-omkit
+  full_name: sgirard84/omkit
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: necrostaz/omkit
+    branch: feature/live-gnd
+  project_ids:
+  - project.omkit
+- type: repo
+  id: repo.skykery-em5-shutter-fix
+  full_name: skykery/em5-shutter-fix
+  listing: listed
+  licences: []
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names; release downloads not checked; script downloads the official file.
+      The repository has no releases.
+  project_ids:
+  - project.em5-shutter-fix
+- type: repo
+  id: repo.smilingchaoscloud-olyom-isp-bench
+  full_name: SmilingChaosCloud/olyom-isp-bench
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: GPL-3.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.olyom-isp-bench
 - type: repo
   id: repo.superhighfives-mark-one
   full_name: superhighfives/mark-one
@@ -792,6 +1333,35 @@ records:
     basis: No file with an update-file name in the default branch; release attachments not opened. It keeps a zip of db
       firmware v0.3.0, which was not opened. The repository has no releases.
 - type: repo
+  id: repo.thrains0220-byte-ep5-fw-reverse
+  full_name: thrains0220-byte/ep5-fw-reverse
+  listing: listed
+  licences: []
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  project_ids:
+  - project.ep5-fw-reverse
+- type: repo
+  id: repo.tsmkirby-oly-fw-analysis
+  full_name: tsmkirby/oly_fw_analysis
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: fishcu/oly_fw_analysis
+    branch: research/om3-af-profiles
+  project_ids:
+  - project.om3-af-profiles
+- type: repo
   id: repo.waltnara-om3-minigame
   full_name: WaltNara/om3-minigame
   listing: listed
@@ -821,6 +1391,20 @@ records:
     basis: No file with an update-file name in the default branch. No release attachment is named like camera firmware;
       judged by name, not opened.
 - type: repo
+  id: repo.xx25-xz1-childlock
+  full_name: xx25/xz1-childlock
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: Apache-2.0
+  screening:
+    files: false
+    releases: false
+    checked_on: '2026-12-24'
+    basis: README says the repository holds no Olympus/OM firmware. The repository has no releases.
+  project_ids:
+  - project.xz1-childlock
+- type: repo
   id: repo.yogihybo-olympus-em5ii-firmware
   full_name: yogihybo/Olympus-EM5ii-Firmware
   listing: listed
@@ -845,3 +1429,20 @@ records:
     - docs/*.md
     - notes/*.md
     threads: []
+- type: repo
+  id: repo.yogihybo-om-emu
+  full_name: yogihybo/om-emu
+  listing: listed
+  licences:
+  - covers: repository
+    spdx: MIT
+  screening:
+    files: null
+    releases: false
+    checked_on: '2026-12-24'
+    basis: No update image among the tracked file names. The repository has no releases.
+  fork_of:
+    full_name: flatpanda/om-emu
+    branch: mcp-server
+  project_ids:
+  - project.om-emu

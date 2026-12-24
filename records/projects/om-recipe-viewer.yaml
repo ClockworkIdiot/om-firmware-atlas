@@ -1,0 +1,39 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-recipe-viewer
+  title: OM Recipe Viewer
+  summary: A web page that shows which colour profile, tone and white balance settings a camera used for a JPEG.
+  source_refs:
+  - source.om-recipe-viewer.readme
+  topics:
+  - colour
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/aceeedev/om-viewer
+  kind: tool
+  camera_ids: []
+  contribution_home: https://github.com/aceeedev/om-viewer/issues
+  related_projects:
+  - project.om3-recipe-studio
+  - project.caduceus-om3
+  status_summary: Live at omviewer.com. It reads JPEGs from OM SYSTEM cameras, and from Olympus cameras that store the same
+    information. The newest commit is from 2026-12-04.
+  tagline: Find out how a JPEG got its look.
+  description:
+  - Open a photo to see its colour wheel, monochrome filter, tone curve and white balance, drawn like the camera's own screens.
+    The photo stays in your browser.
+  maintainers:
+  - label: aceeedev
+    url: https://github.com/aceeedev
+  links:
+  - label: Open the viewer
+    url: https://omviewer.com
+  features:
+  - name: Recipe from a photo
+    summary: Colour, monochrome, tone and white balance settings of a JPEG.
+    camera_ids: []
+    status: released
+    themes:
+    - own-looks
+    source_ref: source.om-recipe-viewer.readme

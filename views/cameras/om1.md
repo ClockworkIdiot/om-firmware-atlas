@@ -94,6 +94,8 @@ Stock update file OLY_E_143_1900_0000_0000.BIN.
 
 - [OM Startrack](../projects/om-startrack.md#for-om1) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
 - [OM-1 colour profiles](../projects/om1-color-profiles.md#for-om1) · [Repository or project home](https://github.com/BlueRibbonBeer/om1-color-profiles)
+- [Camera WiFi Manager](../projects/camera-wifi-manager.md#for-om1) · [Repository or project home](https://github.com/dpolarov/olympus-view-and-delete)
+- [db link](../projects/db-link.md#for-om1) · [Repository or project home](https://github.com/azqeurio/db_link)
 
 ## Sources and record
 

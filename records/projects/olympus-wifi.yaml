@@ -1,0 +1,48 @@
+schema_version: 1
+records:
+- type: project
+  id: project.olympus-wifi
+  title: olympus-wifi
+  summary: 'Python tools for Olympus cameras with Wi-Fi: download photos, watch live view, take pictures and set the clock.'
+  source_refs:
+  - source.olympus-wifi.readme
+  - source.olympus-wifi.usage
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/joergmlpts/olympus-wifi
+  kind: tool
+  camera_ids: []
+  contribution_home: https://github.com/joergmlpts/olympus-wifi/issues
+  related_projects:
+  - project.oly-remote
+  - project.omcap
+  status_summary: A mature project with full documentation. Version 1.0.2 is from 2026-11-10.
+  tagline: Olympus Wi-Fi from the command line on Linux, Mac and Windows.
+  description:
+  - Four small programs download photos, show live view, control the camera and turn its GPS logs into GPX tracks. Developers
+    can use the same code as a library.
+  - It works with the official firmware and changes nothing in the camera.
+  maintainers:
+  - label: joergmlpts
+    url: https://github.com/joergmlpts
+  links:
+  - label: Documentation
+    url: https://olympus-wifi.readthedocs.io/
+  features:
+  - name: Photo download
+    summary: Copies new photos over Wi-Fi.
+    camera_ids: []
+    status: released
+    themes:
+    - computer
+    source_ref: source.olympus-wifi.usage
+  - name: Live view and control
+    summary: Shows live view, takes pictures and changes settings.
+    camera_ids: []
+    status: released
+    themes:
+    - computer
+    source_ref: source.olympus-wifi.usage

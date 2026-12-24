@@ -8,7 +8,7 @@ Notes, an emulator, an SD card plugin loader and an experimental open kernel for
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 2,601 | ~651 |
-| [em10-fw.yaml](../../../records/sources/em10-fw.yaml) | Find the relevant source/observation ID; use bounded reads | 1,606 | ~402 |
+| [em10-fw.yaml](../../../records/projects/em10-fw.yaml) | Project scope, related work and contribution destination | 2,954 | ~739 |
+| [em10-fw.yaml](../../../records/sources/em10-fw.yaml) | Find the relevant source/observation ID; use bounded reads | 1,927 | ~482 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

@@ -1,0 +1,51 @@
+schema_version: 1
+records:
+- type: project
+  id: project.nina-omcamera
+  title: OM camera plug-in for N.I.N.A.
+  summary: Lets the free astronomy program N.I.N.A. control OM SYSTEM and Olympus OM-D cameras over USB, with RAW files
+    and focus.
+  source_refs:
+  - source.nina-omcamera.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/aglotero/NINA.Plugin.OMCamera
+  kind: tool
+  camera_ids:
+  - camera.om1-ii
+  contribution_home: https://github.com/aglotero/NINA.Plugin.OMCamera/issues
+  related_projects:
+  - project.om-tether-linux
+  - project.om-startrack
+  status_summary: Written around the OM-1 Mark II. The page expects any camera that tethers with OM Workspace to work. Version
+    1.3.0 is from 2026-11-04.
+  tagline: Deep-sky photography with an OM camera on Windows.
+  description:
+  - Exposures, bulb, ISO and aperture work from inside N.I.N.A., and photos arrive as full 12-bit RAW data. The lens can
+    act as an electronic focuser.
+  - It needs OM Workspace on the same computer, because it uses the maker's own camera library from there. It works with
+    the official firmware and changes nothing in the camera.
+  maintainers:
+  - label: aglotero
+    url: https://github.com/aglotero
+  features:
+  - name: Tethered astrophotography
+    summary: Timed and bulb exposures with ISO, aperture and live view.
+    camera_ids:
+    - camera.om1-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.nina-omcamera.readme
+  - name: Lens as focuser
+    summary: N.I.N.A. can move the focus of the lens.
+    camera_ids:
+    - camera.om1-ii
+    status: released
+    themes:
+    - computer
+    - focus-aids
+    source_ref: source.nina-omcamera.readme

@@ -108,12 +108,27 @@ def library(catalogue):
     return text + "\n</div>\n\n</div>\n"
 
 
+def is_app(project):
+    """A program for owners that works with the camera as it is, as opposed to a tool for firmware work."""
+    topics = set(project["topics"])
+    return project["kind"] == "tool" and bool(topics & {"interfaces", "capture", "colour"}) and not topics & {"platform", "patching", "emulation"}
+
+
+def apps_index(catalogue):
+    path = "views/mods/apps.md"
+    rows = sorted((r for r in catalogue.of_type("project") if is_app(r)), key=lambda r: r["title"].lower())
+    text = GENERATED + ("# Apps for your camera\n\nRemote control, photo transfer and recipe programs from the community. They work with the official firmware, "
+                        "so there is nothing to install on the camera. The cameras named are the ones each project tested or was made for.\n\n")
+    return text + '<div class="project-grid" markdown="1">\n\n' + "".join(project_card(catalogue, path, r) for r in rows) + "</div>\n"
+
+
 def tools_index(catalogue):
     path = "views/research/tools.md"
-    rows = [r for r in catalogue.of_type("project") if r["kind"] not in MOD_KINDS]
+    rows = [r for r in catalogue.of_type("project") if r["kind"] not in MOD_KINDS and not is_app(r)]
     rows.sort(key=lambda r: (bool(r.get("images")), r["title"]), reverse=True)
     text = GENERATED + ("# Research tools and notes\n\nEmulators, analysis tools and firmware notes to build on. "
-                        "Each is run by its own maintainers.\n\n")
+                        "Each is run by its own maintainers. "
+                        f"Looking for a remote control or photo transfer? See [apps for your camera]({link(path, 'views/mods/apps.md')}).\n\n")
     text += '<div class="project-grid" markdown="1">\n\n' + "".join(project_card(catalogue, path, r) for r in rows) + "</div>\n\n"
     text += (f"- [Research workbench](https://github.com/xulfr/om-firmware-atlas/blob/main/workbench/README.md): analyse firmware on your own computer and link it to these records.\n"
              f"- [All repositories]({link(path, 'views/repos/index.md')}), including ones found but not reviewed yet.\n")

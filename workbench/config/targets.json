@@ -18,6 +18,8 @@
     "epl2-1402": {"runtime_base": "0x6ed81420", "runtime_base_source": "epl2-mod src/build-peaking-menu.py BASE"},
     "tg7-1103": {"runtime_base": "0x60021020", "runtime_base_source": "om-emu emu/src/fw/models.mjs E145 image_base"},
     "em10-iii-1200": {"runtime_base": "0x60400020", "runtime_base_source": "om-emu emu/src/fw/models.mjs E130 image_base"},
-    "om1-1900": {"runtime_base": "0x60021020", "runtime_base_source": "om-emu emu/src/fw/models.mjs E143 image_base"}
+    "om1-1900": {"runtime_base": "0x60021020", "runtime_base_source": "om-emu emu/src/fw/models.mjs E143 image_base"},
+    "epl9-1101": {"runtime_base": "0x60400020", "runtime_base_source": "epl9-lab docs/epl9-1.1-initial-findings.md, candidate analysis base; same as om-emu E133 image_base"},
+    "ep5-1800": {"runtime_base": "0x7e101020", "runtime_base_source": "ep5-fw-reverse docs/EP5_STOCK_SD_COLOR.md, main program CPU base"}
   }
 }

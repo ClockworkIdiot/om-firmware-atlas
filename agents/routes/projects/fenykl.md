@@ -8,9 +8,9 @@ Loader flashed once, then C plugins from the SD card hook the firmware. E-M10 Ma
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [fenykl.yaml](../../../records/projects/fenykl.yaml) | Project scope, related work and contribution destination | 8,215 | ~2,054 |
+| [fenykl.yaml](../../../records/projects/fenykl.yaml) | Project scope, related work and contribution destination | 9,194 | ~2,299 |
 | [caduceus-discord.yaml](../../../records/sources/caduceus-discord.yaml) | Find the relevant source/observation ID; use bounded reads | 4,094 | ~1,024 |
-| [fenykl.yaml](../../../records/sources/fenykl.yaml) | Find the relevant source/observation ID; use bounded reads | 6,587 | ~1,647 |
+| [fenykl.yaml](../../../records/sources/fenykl.yaml) | Find the relevant source/observation ID; use bounded reads | 7,253 | ~1,814 |
 | [fenykl.yaml](../../../records/evidence/fenykl.yaml) | Find the relevant source/observation ID; use bounded reads | 3,299 | ~825 |
 
 Follow only relevant camera/topic routes. Upstream policies apply to work there; Atlas does not assign ownership across projects.

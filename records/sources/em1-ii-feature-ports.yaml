@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em1-ii-feature-ports.report
+  title: E-M1 Mark II feature patches
+  summary: The three changes, how they were matched to 3.7 and what is untested.
+  source_kind: github-file
+  repo_id: repo.kylemsguy-oly-fw-analysis
+  path: docs/features/em1-ii/FEATURE_PATCHES.md
+  commit: 3171720a5a033dd1f8dab64d90de416ef215a27c
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.em1-ii-feature-ports.em10-ii
+  title: E-M10 Mark II recording limit analysis
+  summary: What an old 1.4 modification changed.
+  source_kind: github-file
+  repo_id: repo.kylemsguy-oly-fw-analysis
+  path: docs/features/em10-ii/FEATURE_PATCHES.md
+  commit: 3171720a5a033dd1f8dab64d90de416ef215a27c
+  last_reviewed: '2026-12-24'

@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om3-recipe-studio.v0.9.5-public-beta
+  project_id: project.om3-recipe-studio
+  tag: v0.9.5-public-beta
+  title: OM-3 Recipe Studio 0.9.5
+  date: '2026-12-02'
+  prerelease: true
+  camera_ids:
+  - camera.om3
+  highlights:
+  - Exported photos no longer carry the author's serial numbers
+  - Credits for the monochrome presets
+  source_ref: source.om3-recipe-studio.readme

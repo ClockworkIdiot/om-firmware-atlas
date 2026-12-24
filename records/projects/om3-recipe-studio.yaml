@@ -1,0 +1,48 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om3-recipe-studio
+  title: OM-3 Recipe Studio
+  summary: A Windows program for making and sharing OM-3 colour and monochrome recipes on official firmware. Closed source.
+  source_refs:
+  - source.om3-recipe-studio.readme
+  topics:
+  - colour
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/roxsoulee/OM3-Recipe-Studio
+  kind: tool
+  camera_ids:
+  - camera.om3
+  contribution_home: https://github.com/roxsoulee/OM3-Recipe-Studio/issues
+  related_projects:
+  - project.om-recipe-viewer
+  - project.caduceus-om3
+  status_summary: Public beta 0.9.5 (2026-12-02). Photos exported with 0.9.4 or earlier held the author's camera serial
+    numbers, so export them again before sharing.
+  tagline: Design OM-3 recipes on your computer.
+  description:
+  - Set the colour or monochrome controls, preview the result and save it as a recipe JPEG or an OM Workspace settings file.
+    English and Traditional Chinese are included.
+  - The source code is not published. The licence lets you use and share the program, but not sell it.
+  maintainers:
+  - label: roxsoulee
+    url: https://github.com/roxsoulee
+  features:
+  - name: Recipe editor
+    summary: Colour and monochrome recipes with a preview.
+    camera_ids:
+    - camera.om3
+    status: beta
+    themes:
+    - own-looks
+    - monochrome
+    source_ref: source.om3-recipe-studio.readme
+  - name: OM Workspace files
+    summary: Reads and writes .oes recipe files.
+    camera_ids:
+    - camera.om3
+    status: beta
+    themes:
+    - own-looks
+    source_ref: source.om3-recipe-studio.readme

@@ -24,4 +24,5 @@ records:
   - project.db-firmware
   - project.caduceus-em10-ii
   - project.fenykl-film-recipes
+  - project.em1-ii-feature-ports
   coverage: initial-review

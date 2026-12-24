@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.nina-omcamera.readme
+  title: N.I.N.A. plug-in overview
+  summary: Features, supported cameras, requirements and install.
+  source_kind: github-file
+  repo_id: repo.aglotero-nina-plugin-omcamera
+  path: README.md
+  commit: abd94ba53919309be1a420e4e132b431d1a8865f
+  last_reviewed: '2026-12-24'

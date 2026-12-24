@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.db-link.readme
+  title: db link overview
+  summary: Features and a compatibility table by camera.
+  source_kind: github-file
+  repo_id: repo.azqeurio-db-link
+  path: README.md
+  commit: 33b1f7e3d311967ed17a675a8561748977623fe3
+  last_reviewed: '2026-12-24'

@@ -55,7 +55,7 @@ It is open source, for the OM-3 on firmware 1.1 only, and grew out of Caduceus f
 
 [Before you install: risks and recovery](../../docs/before-you-install.md)
 
-**For this camera:** 24 features, including Peaking from the menu, Dials and the Fn lever and SD card build.
+**For this camera:** 25 features, including Peaking from the menu, Dials and the Fn lever and SD card build.
 { .card-for }
 
 **Get it:** [v0.42-beta (pre-release)](https://github.com/androidfanman/caduceus-om3/releases/tag/v0.42-beta), 16 Dec 2026 · [Install guide](https://androidfanman.github.io/caduceus-om3/pages/install/)
@@ -360,6 +360,18 @@ A film sim can carry its own ISO (L80, L100 or 200 to 102400), chosen in LookLab
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Movie bitrate and film sets (fork)** <span class="pill pill-testing">Testing</span>
+{ .feature-head #feature-movie-bitrate-and-film-sets-fork }
+
+A fork by buburun keeps two features that Caduceus for OM-3 did not take over: H.265 movies with the standard picture modes and a bitrate choice, and film sets with their own curves. It is based on the November version.
+
+[OM-3](../cameras/om3.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Gallery
@@ -485,5 +497,6 @@ Talk about it at [Caduceus Discord](../../docs/community.md#caduceus-discord), [
 - [Caduceus for OM-3 v0.42-beta notes](../sources/om3.v042-beta.md)
 - [OM-3 stock routines that can be reused](../sources/om3.note-stock-reuse.md)
 - [OM-3 tone and colour summary](../sources/om3.note-tone-colour.md)
+- [Caduceus for OM-3, fork by buburun](../sources/om3.buburun-fork.md)
 
 [Canonical record](../../records/projects/caduceus-om3.yaml) · Last reviewed 23 Dec 2026.

@@ -1,0 +1,13 @@
+schema_version: 1
+records:
+- type: release
+  id: release.olympus-wifi.v1.0.2
+  project_id: project.olympus-wifi
+  tag: v1.0.2
+  title: olympus-wifi 1.0.2
+  date: '2026-11-10'
+  prerelease: false
+  camera_ids: []
+  highlights:
+  - Fixes a live view fault
+  source_ref: source.olympus-wifi.readme

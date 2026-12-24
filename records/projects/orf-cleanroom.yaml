@@ -1,0 +1,34 @@
+schema_version: 1
+records:
+- type: project
+  id: project.orf-cleanroom
+  title: ORF clean-room decoder
+  summary: Notes and a reference decoder for compressed Olympus and OM SYSTEM RAW files. Its clean-room origin is unverified.
+  source_refs:
+  - source.orf-cleanroom.readme
+  - source.orf-cleanroom.provenance
+  topics:
+  - tooling
+  - capture
+  last_reviewed: '2026-12-24'
+  url: https://github.com/radialmonster/orf-cleanroom
+  kind: reference
+  camera_ids: []
+  contribution_home: https://github.com/radialmonster/orf-cleanroom/issues
+  related_projects: []
+  status_summary: Active, updated on 2026-12-24. The decoder ran on 87 compressed files, with no independent check yet.
+  tagline: Working out how compressed ORF files are packed.
+  description:
+  - The project describes the ORF format from public documents, patents and measurements, so that any RAW program can read
+    it.
+  - An outside review found that its compressed decoder closely matches another decoder. The project says so itself. Read
+    its provenance page before you rely on it as independent work.
+  maintainers:
+  - label: radialmonster
+    url: https://github.com/radialmonster
+  features:
+  - name: Reference decoder
+    summary: Reads fixed-size and compressed ORF files, under the project's own checks.
+    camera_ids: []
+    status: testing
+    source_ref: source.orf-cleanroom.readme

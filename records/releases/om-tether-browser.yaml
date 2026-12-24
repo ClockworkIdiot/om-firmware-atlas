@@ -1,0 +1,14 @@
+schema_version: 1
+records:
+- type: release
+  id: release.om-tether-browser.v1.0
+  project_id: project.om-tether-browser
+  tag: v1.0
+  title: OM Tether 1.0
+  date: '2026-12-09'
+  prerelease: false
+  camera_ids:
+  - camera.om5-ii
+  highlights:
+  - First public version
+  source_ref: source.om-tether-browser.readme

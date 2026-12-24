@@ -27,3 +27,21 @@ records:
   path: FEATURES.md
   commit: 998f929ca70155c77b6773f68e927ced15ea9712
   last_reviewed: '2026-12-23'
+- type: source
+  id: source.omcap.mk2
+  title: 'omcap on the E-M1 Mark II: Wi-Fi results'
+  summary: What works over Wi-Fi on an E-M1 Mark II, with speeds.
+  source_kind: github-file
+  repo_id: repo.bobczan-omcap
+  path: tools/mk2/wifi-results.md
+  commit: 311887c41d9f6f5fb5f598f35b1f4330ef58307c
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.omcap.mk2-readme
+  title: omcap fork with E-M1 Mark II support
+  summary: Features and what changed in the fork by bobczan.
+  source_kind: github-file
+  repo_id: repo.bobczan-omcap
+  path: README.md
+  commit: 311887c41d9f6f5fb5f598f35b1f4330ef58307c
+  last_reviewed: '2026-12-24'
