@@ -81,6 +81,8 @@ Stock update file OLY_E_118_4100_0000_0000.BIN.
 ## Projects and repositories
 
 - [Caduceus for E-M5 Mark II](../projects/caduceus-em5-ii.md#for-em5-ii) · [Repository or project home](https://github.com/yogihybo/Olympus-EM5ii-Firmware)
+- [E-M5 Mark II colour research](../projects/em5ii-fw.md#for-em5-ii) · [Repository or project home](https://github.com/harshmandan/em5ii-fw)
+- [OMLight](../projects/omlight.md#for-em5-ii) · [Repository or project home](https://github.com/nico2525nn/omlight)
 
 ## Sources and record
 

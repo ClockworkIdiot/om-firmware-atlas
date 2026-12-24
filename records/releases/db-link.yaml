@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.db-link.v1.2.0i
+  project_id: project.db-link
+  tag: v1.2.0i
+  title: db link 1.2.0i
+  date: '2026-07-16'
+  prerelease: false
+  camera_ids:
+  - camera.om1
+  highlights:
+  - RAW processing with RawForge
+  - Comparison of the OM-5 models
+  source_ref: source.db-link.readme

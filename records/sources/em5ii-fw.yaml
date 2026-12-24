@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.em5ii-fw.readme
+  title: E-M5 Mark II colour research overview
+  summary: State, inputs and tools.
+  source_kind: github-file
+  repo_id: repo.harshmandan-em5ii-fw
+  path: README.md
+  commit: 6deb982ffdb2426f4009888e74b0af4d431381c5
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.em5ii-fw.findings
+  title: E-M5 Mark II colour findings
+  summary: What the firmware already has and what is missing, with evidence levels.
+  source_kind: github-file
+  repo_id: repo.harshmandan-em5ii-fw
+  path: docs/FINDINGS.md
+  commit: 6deb982ffdb2426f4009888e74b0af4d431381c5
+  last_reviewed: '2026-12-24'

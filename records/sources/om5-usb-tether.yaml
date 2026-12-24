@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om5-usb-tether.readme
+  title: OM-5 USB tethering overview
+  summary: What was tested on Windows and Mac, and how to start.
+  source_kind: github-file
+  repo_id: repo.hexonmd-om5-usb-tether
+  path: README.md
+  commit: 689208b8febd56a03beca29bf12d90fed45e244d
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om5-usb-tether.enable
+  title: Enable USB remote on the OM-5
+  summary: Back up settings, change the USB preference and restore them.
+  source_kind: github-file
+  repo_id: repo.hexonmd-om5-usb-tether
+  path: docs/enable-usb-remote.md
+  commit: 689208b8febd56a03beca29bf12d90fed45e244d
+  last_reviewed: '2026-12-24'

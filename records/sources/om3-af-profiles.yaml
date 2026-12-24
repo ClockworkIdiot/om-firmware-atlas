@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om3-af-profiles.af
+  title: OM-3 autofocus button profiles
+  summary: Design, stock behaviour, emulator results and what is unsolved.
+  source_kind: github-file
+  repo_id: repo.tsmkirby-oly-fw-analysis
+  path: docs/features/om-3/AF_BUTTON_PROFILES.md
+  commit: 3639ada26e32863e70327e35f8c9e000640aa43c
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om3-af-profiles.subject
+  title: OM-3 subject detection notes
+  summary: How subject detection connects to autofocus in the OM-3.
+  source_kind: github-file
+  repo_id: repo.tsmkirby-oly-fw-analysis
+  path: docs/features/om-3/SUBJECT_DETECTION.md
+  commit: 3639ada26e32863e70327e35f8c9e000640aa43c
+  last_reviewed: '2026-12-24'

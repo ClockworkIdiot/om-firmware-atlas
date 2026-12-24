@@ -8,7 +8,7 @@ Exact ID: `camera.om1-ii`. Codes: E146. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om1-ii.yaml](../../../records/cameras/om1-ii.yaml) | Identity and aliases | 565 | ~142 |
+| [om1-ii.yaml](../../../records/cameras/om1-ii.yaml) | Identity and aliases | 619 | ~155 |
 | [om1-ii-1300.yaml](../../../records/firmware/om1-ii/om1-ii-1300.yaml) | OM-1 Mark II firmware 1.3 | 756 | ~189 |
 
 ## Existing project homes
@@ -16,6 +16,8 @@ Exact ID: `camera.om1-ii`. Codes: E146. [Human status view](../../../views/camer
 - [OM-Emu](../projects/om-emu.md): Firmware lab, model ports, traces and patch overlays.
 - [Historical manual update research](../projects/manual-update.md): Historical SD update procedure and model naming.
 - [OM Startrack](../projects/om-startrack.md): Follows the stars with the sensor stabiliser on the OM-1 (1.9) and OM-1 Mark II (1.3), guided by an Android app.
+- [omtether for Linux](../projects/om-tether-linux.md): Wireless and USB tethering on Linux for the OM-1 Mark II, with darktable and astronomy software.
+- [OM camera plug-in for N.I.N.A.](../projects/nina-omcamera.md): Lets the free astronomy program N.I.N.A. control OM SYSTEM and Olympus OM-D cameras over USB, with RAW files and focus.
 
 Compact technical reference for this camera: [reference shard](../reference/om1-ii.md).
 

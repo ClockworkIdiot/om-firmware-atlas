@@ -1,0 +1,78 @@
+schema_version: 1
+records:
+- type: project
+  id: project.caduceus-em1-ii
+  title: Caduceus for E-M1 Mark II
+  summary: Film looks from the SD card, 65:24 and 21:9 shapes, and longer movies for the E-M1 Mark II on 3.7.
+  source_refs:
+  - source.caduceus-em1-ii.port
+  - source.caduceus-em1-ii.changelog
+  - source.caduceus-em1-ii.memory
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/emudojo/caduceus
+  kind: mod
+  camera_ids:
+  - camera.em1-ii
+  contribution_home: https://github.com/emudojo/caduceus/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.em12-firmware
+  - project.em1-ii-final-mod
+  status_summary: 'Version 0.4c15 (2026-11-13) was tested on the author''s camera. No work has been published since. No
+    finished file is offered: the repository holds the edits and a build script.'
+  tagline: A Caduceus port for the OM-D E-M1 Mark II.
+  description:
+  - Sixteen looks sit in the Color Creator screen, with hue and lightness from Caduceus. They are built in or read from
+    a file on the SD card.
+  - 65:24 and 21:9 join the photo shapes. In-camera focus stacking accepts any autofocus lens, and movies can run past the
+    usual time limit.
+  - The work is on a branch of a Caduceus fork. The main page still describes the PEN E-P7, so read the E-M1 Mark II notes
+    instead.
+  maintainers:
+  - label: emudojo
+    url: https://github.com/emudojo
+  links:
+  - label: The branch with this work
+    url: https://github.com/emudojo/caduceus/tree/omdem12-implement-colors-more
+  camera_notes:
+  - camera_id: camera.em1-ii
+    note: There is no install guide or finished file for this camera, so none is linked. EM12 Firmware offers a finished
+      file with similar features.
+  features:
+  - name: Looks in Color Creator
+    summary: Sixteen looks, built in or loaded from the SD card.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - film-looks
+    - card-loaded
+    source_ref: source.caduceus-em1-ii.changelog
+  - name: 65:24 and 21:9 shapes
+    summary: With their own icons and focus area display.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - aspect-ratios
+    source_ref: source.caduceus-em1-ii.changelog
+  - name: Stacking with any autofocus lens
+    summary: Removes the list of approved lenses.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - focus-stacking
+    source_ref: source.caduceus-em1-ii.port
+  - name: Longer movies
+    summary: Recording up to nine hours by the timer.
+    camera_ids:
+    - camera.em1-ii
+    status: testing
+    themes:
+    - video
+    source_ref: source.caduceus-em1-ii.port

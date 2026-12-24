@@ -10,6 +10,9 @@ Model E130
 
 <section class="camera-view" id="install" data-view markdown="1">
 
+On this page: [In development](#in-development)
+{ .page-jumps }
+
 
 **[Before you install](../../docs/before-you-install.md)** · Unofficial firmware can stop your camera from starting. Recovery is not guaranteed.
 { .install-note }
@@ -43,6 +46,12 @@ No release page is published. The install guide says where to get the file.
 
 [Full project details](../projects/em10-iii-battery-icon.md#for-em10-iii)
 
+### OMD Add-on Firmware { #omd-add-on-firmware }
+
+An experiment for people who can judge the risk. The project asks you to confirm an update and recovery procedure first, so no install guide is linked here.
+
+[Full project details](../projects/omd-add-on-firmware.md#for-em10-iii)
+
 
 ## Going back, and getting help { #help }
 
@@ -74,6 +83,7 @@ Stock update file OLY_E_130_1200_0000_0000.BIN.
 ## Projects and repositories
 
 - [E-M10 Mark III battery icon fix](../projects/em10-iii-battery-icon.md#for-em10-iii) · [Repository or project home](https://github.com/adrian3/olympus-e-m10-mark-iii-battery-icon-fix)
+- [OMD Add-on Firmware](../projects/omd-add-on-firmware.md#for-em10-iii) · [Repository or project home](https://github.com/pongallery/OMD-Add-on-Firmware)
 
 ## Sources and record
 

@@ -1,0 +1,48 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om-tether-browser
+  title: OM Tether (browser)
+  summary: Remote control and automatic photo transfer for the OM-5 Mark II over Wi-Fi, in your web browser. In eight languages.
+  source_refs:
+  - source.om-tether-browser.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/avold1/om-tether
+  kind: tool
+  camera_ids:
+  - camera.om5-ii
+  contribution_home: https://github.com/avold1/om-tether/issues
+  related_projects:
+  - project.omcap
+  - project.om-tether-linux
+  status_summary: Made for the OM-5 Mark II; other cameras are untested. Version 1.0 is from 2026-12-09.
+  tagline: Your OM-5 Mark II in a browser window.
+  description:
+  - Live view has a grid, histogram, magnifier and focus peaking. You can shoot single photos, bursts, video, long exposures
+    and intervals, and manage the card.
+  - New photos can copy themselves to a folder by year and month. Nothing is sent to the internet. It works with the official
+    firmware and changes nothing in the camera.
+  maintainers:
+  - label: avold1
+    url: https://github.com/avold1
+  features:
+  - name: Remote control with live view
+    summary: Exposure, focus by clicking, video, bulb modes and intervals.
+    camera_ids:
+    - camera.om5-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.om-tether-browser.readme
+  - name: Automatic transfer
+    summary: New photos go to a folder on your computer.
+    camera_ids:
+    - camera.om5-ii
+    status: released
+    themes:
+    - computer
+    source_ref: source.om-tether-browser.readme

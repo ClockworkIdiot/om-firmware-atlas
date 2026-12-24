@@ -20,4 +20,7 @@ records:
   - project.em1-ii-final-mod
   - project.em12-firmware
   - project.em1-ii-firmware-hack
+  - project.caduceus-em1-ii
+  - project.em1-ii-feature-ports
+  - project.omcap
   coverage: initial-review

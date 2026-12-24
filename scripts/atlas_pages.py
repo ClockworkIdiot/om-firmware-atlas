@@ -372,7 +372,8 @@ def mods_index(catalogue):
     text += filter_bar("mods", "Name or feature", camera=[short_name(catalogue.records[c]["title"]) for c in offered])
     text += "Menu lists on a dark screen are drawn by the Atlas from the project's feature list. They are not screenshots.\n{ .image-caption }\n\n"
     text += '<div class="project-grid" id="mods" markdown="1">\n\n' + "".join(project_card(catalogue, path, r) for r in rows) + "</div>\n\n"
-    text += f"Looking for emulators, analysis tools or notes? See [research tools]({link(path, 'views/research/tools.md')}).\n"
+    text += (f"Looking for emulators, analysis tools or notes? See [research tools]({link(path, 'views/research/tools.md')}). "
+             f"To control the camera or copy photos without changing its firmware, see [apps for your camera]({link(path, 'views/mods/apps.md')}).\n")
     return text
 
 

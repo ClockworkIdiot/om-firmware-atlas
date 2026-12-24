@@ -79,6 +79,8 @@ Stock OM-1 Mark II 1.3 firmware referenced in cross-body comparisons and Discord
 - [OM-Emu](../projects/om-emu.md#for-om1-ii) · [Repository or project home](https://github.com/flatpanda/om-emu)
 - [Historical manual update research](../projects/manual-update.md#for-om1-ii) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
 - [OM Startrack](../projects/om-startrack.md#for-om1-ii) · [Repository or project home](https://github.com/kingoflolz/om-startrack)
+- [omtether for Linux](../projects/om-tether-linux.md#for-om1-ii) · [Repository or project home](https://github.com/n0p/om-tether)
+- [OM camera plug-in for N.I.N.A.](../projects/nina-omcamera.md#for-om1-ii) · [Repository or project home](https://github.com/aglotero/NINA.Plugin.OMCamera)
 
 ## Named addresses { #address-list }
 

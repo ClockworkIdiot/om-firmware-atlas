@@ -46,6 +46,7 @@ records:
   - source.om3.v042-beta
   - source.om3.note-stock-reuse
   - source.om3.note-tone-colour
+  - source.om3.buburun-fork
   topics:
   - colour
   - interfaces
@@ -368,6 +369,16 @@ records:
     themes: [exposure]
     since: v0.41
     source_ref: source.om3.v041
+  - name: Movie bitrate and film sets (fork)
+    summary: 'A fork by buburun keeps two features that Caduceus for OM-3 did not take over: H.265 movies with the standard
+      picture modes and a bitrate choice, and film sets with their own curves. It is based on the November version.'
+    camera_ids:
+    - camera.om3
+    status: testing
+    themes:
+    - video
+    - film-looks
+    source_ref: source.om3.buburun-fork
   images:
   - path: assets/projects/caduceus-om3/film-portra-400.jpg
     alt: A Paris street scene at night with warm, soft colour

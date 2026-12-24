@@ -1,0 +1,53 @@
+schema_version: 1
+records:
+- type: project
+  id: project.omd-add-on-firmware
+  title: OMD Add-on Firmware
+  summary: Two experimental tone changes for the E-M10 Mark III on 1.2, a first step to bringing om10mi-mods looks to it.
+  source_refs:
+  - source.omd-add-on-firmware.readme
+  - source.omd-add-on-firmware.development
+  topics:
+  - colour
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/pongallery/OMD-Add-on-Firmware
+  kind: mod
+  camera_ids:
+  - camera.em10-iii
+  contribution_home: https://github.com/pongallery/OMD-Add-on-Firmware/issues
+  related_projects:
+  - project.om10mi-mods
+  - project.em10-iii-battery-icon
+  status_summary: Experimental, with no stable release. One tester installed it and took photos, but the tone change has
+    not been compared under controlled conditions. The newest commit is from 2026-12-12.
+  tagline: First tone experiments for the OM-D E-M10 Mark III.
+  description:
+  - Each build changes one tone table, the one behind the Muted picture mode. Soft Tone lifts shadows and lowers highlights
+    a little. Eterna Tone uses the Eterna curve from om10mi-mods.
+  - There is no new menu and no colour change yet. The notes trace how the camera picks its tone tables, for anyone who
+    wants to take it further.
+  maintainers:
+  - label: pongallery
+    url: https://github.com/pongallery
+  camera_notes:
+  - camera_id: camera.em10-iii
+    note: An experiment for people who can judge the risk. The project asks you to confirm an update and recovery procedure
+      first, so no install guide is linked here.
+  features:
+  - name: Soft Tone
+    summary: Softer contrast in the Muted picture mode.
+    camera_ids:
+    - camera.em10-iii
+    status: testing
+    themes:
+    - film-looks
+    source_ref: source.omd-add-on-firmware.development
+  - name: Eterna Tone
+    summary: The Eterna curve from om10mi-mods in the Muted picture mode.
+    camera_ids:
+    - camera.em10-iii
+    status: testing
+    themes:
+    - film-looks
+    source_ref: source.omd-add-on-firmware.development

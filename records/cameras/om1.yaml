@@ -20,4 +20,6 @@ records:
   project_ids:
   - project.om-startrack
   - project.om1-color-profiles
+  - project.camera-wifi-manager
+  - project.db-link
   coverage: initial-review

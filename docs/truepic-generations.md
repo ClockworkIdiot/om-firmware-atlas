@@ -1,6 +1,6 @@
 # Cameras by TruePic generation
 
-Find where your camera sits among 37 Olympus and OM SYSTEM Micro Four Thirds bodies, plus one compact, the TG-7. The list runs from the newest TruePic generation to the oldest, with newer bodies first within each group. Years refer to announcements.
+Find where your camera sits among 37 Olympus and OM SYSTEM Micro Four Thirds bodies, plus one compact, the TG-7. The list runs from the newest TruePic generation to the oldest, with newer bodies first within each group. [Older cameras](#older-cameras) from other lines come last. Years refer to announcements.
 
 ![TruePic generations at a glance. X and IX have four bodies each, VIII, VII and VI have eight each, and V has five.](assets/truepic-generations.jpg)
 { .hero-image .is-plain }
@@ -29,7 +29,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - E-PL10 (2019)
 - [E-M5 Mark III](../views/cameras/em5-iii.md) (2019)
 - [E-M1X](../views/cameras/em1x.md) (2019, two processors)
-- E-PL9 (2018)
+- [E-PL9](../views/cameras/epl9.md) (2018)
 - [E-M10 Mark III](../views/cameras/em10-iii.md) (2017)
 - [E-M1 Mark II](../views/cameras/em1-ii.md) (2016)
 
@@ -47,7 +47,7 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 ## TruePic VI
 
 - E-PL6 (2013)
-- E-P5 (2013)
+- [E-P5](../views/cameras/ep5.md) (2013)
 - [E-PM2](../views/cameras/epm2.md) (2012)
 - E-PL5 (2012)
 - [E-M5](../views/cameras/em5.md) (2012)
@@ -63,6 +63,15 @@ Linked models have Atlas camera pages. Before sharing firmware, tools or researc
 - [E-P2](../views/cameras/ep2.md) (2009)
 - [E-P1](../views/cameras/ep1.md) (2009)
 
+## Older cameras { #older-cameras }
+
+An SLR and compacts from other camera lines that have a project in the Atlas.
+
+- [XZ-1](../views/cameras/xz1.md) (2011, compact, TruePic V)
+- [SP-550UZ](../views/cameras/sp550uz.md) (2007, compact, TruePic III according to its project)
+- [E-500](../views/cameras/e500.md) (2005, Four Thirds SLR, TruePic Turbo)
+- [C-2, also sold as D-230](../views/cameras/c2.md) (2001, compact)
+
 ## Sources
 
 The list and original artwork come from the [contributor’s processor overview](https://r-hg.co.uk/om-processors-x4c7kga4/), shared in [Atlas issue #34](https://github.com/xulfr/om-firmware-atlas/issues/34).
@@ -70,3 +79,4 @@ The list and original artwork come from the [contributor’s processor overview]
 - OM SYSTEM specifications for [OM-3 ASTRO](https://explore.omsystem.com/c/en/om-3-astro) and [OM SYSTEM PEN](https://explore.omsystem.com/c/en/pen).
 - Olympus announcements for [E-M1X](https://www.olympus-global.com/news/2019/nr01113.html), [E-PL8](https://www.olympus-global.com/news/2016/nr161012epl8e.html), [PEN-F](https://www.olympus-global.com/news/2016/nr160127penfe.html) and [E-PL1s](https://www.olympus.co.jp/jp/news/2010b/nr101116epl1sj.html).
 - OM SYSTEM’s [archive of discontinued cameras](https://jp.omsystem.com/product/dslr/record/index.html).
+- Digital Photography Review on the [XZ-1](https://www.dpreview.com/articles/5993044524/olympusxz1/), [E-500](https://www.dpreview.com/reviews/olympuse500/2) and [C-2](https://www.dpreview.com/articles/5263535774/olympusc2/).

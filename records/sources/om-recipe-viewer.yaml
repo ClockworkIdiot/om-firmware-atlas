@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-recipe-viewer.readme
+  title: OM Recipe Viewer overview
+  summary: What it shows, supported photos and development notes.
+  source_kind: github-file
+  repo_id: repo.aceeedev-om-viewer
+  path: README.md
+  commit: 053c643f49c353e92ebf4a959da1e2917417688f
+  last_reviewed: '2026-12-24'

@@ -8,12 +8,14 @@ Exact ID: `camera.ep1`. Codes: E068. [Human status view](../../../views/cameras/
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [ep1.yaml](../../../records/cameras/ep1.yaml) | Identity and aliases | 487 | ~122 |
+| [ep1.yaml](../../../records/cameras/ep1.yaml) | Identity and aliases | 540 | ~135 |
 | [ep1-1402.yaml](../../../records/firmware/ep1/ep1-1402.yaml) | PEN E-P1 firmware 1.4 | 535 | ~134 |
 
 ## Existing project homes
 
 - [pen-ep-mods](../projects/pen-ep-mods.md): Builds for the E-P1, E-P2 and E-P3 that turn off a broken stabiliser, with film looks and focus aids for the E-P1.
 - [Nostalgia-OM](../projects/nostalgia-om.md): Film rolls developed inside the OM-3 from RAW data, a film box to pick them, and an early version for the PEN E-P1. In Chinese.
+- [E-P1 Film Simulation Mod](../projects/ep1-film-mod.md): Six film looks on the ART dial and three more in Picture Mode for the PEN E-P1 on 1.4.
+- [E-P1 no-IBIS mod](../projects/ep1-no-ibis-mod.md): Starts a PEN E-P1 on 1.4 with the stabiliser off, for bodies where it is broken and a red icon keeps blinking.
 
 Then choose the [task topic](../topics/index.md). Read exact upstream sections only as needed. Do not transfer test results between models or packages.

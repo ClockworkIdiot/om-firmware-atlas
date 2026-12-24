@@ -195,7 +195,7 @@ def camera_map(catalogue):
 {pins}</ul>
 </div>
 <ul class="map-key"><li><svg viewBox="0 0 28 28" aria-hidden="true"><path class="key-ready" d="M14 4 24 22H4Z"/></svg>A mod has a release</li><li><svg viewBox="0 0 28 28" aria-hidden="true"><path class="key-open" d="M14 4 24 22H4Z"/></svg>In development or research only</li></ul>
-<p class="map-note">Each island is one TruePic processor generation. {route_note} Neighbours on the map are not interchangeable: a mod only fits the camera it names.</p>
+<p class="map-note">Each island is one TruePic processor generation, with one more for older cameras. {route_note} Neighbours on the map are not interchangeable: a mod only fits the camera it names.</p>
 """)
     return drawing
 

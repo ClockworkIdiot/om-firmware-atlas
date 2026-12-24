@@ -23,4 +23,6 @@ records:
   - project.manual-update
   - project.nostalgia-om
   - project.om3-minigame
+  - project.om3-af-profiles
+  - project.om3-recipe-studio
   coverage: initial-review

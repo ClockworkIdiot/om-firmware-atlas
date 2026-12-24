@@ -19,6 +19,8 @@ records:
   - source.fenykl.dsp
   - source.fenykl.dsp-explainer
   - source.caduceus-discord.other-firmware
+  - source.fenykl.epl8-readme
+  - source.fenykl.epl8
   topics:
   - patching
   - platform
@@ -30,6 +32,7 @@ records:
   kind: mod
   camera_ids:
   - camera.em10-ii
+  - camera.epl8
   contribution_home: https://github.com/atx/fenykl/issues
   related_projects:
   - project.fovea
@@ -47,7 +50,16 @@ records:
       as stock.
     going_back_url: https://github.com/atx/fenykl/blob/master/README.md#how-to-install-on-the-e-m10-mark-ii
     checked_on: '2026-12-23'
-  tagline: A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
+  - camera_id: camera.epl8
+    firmware_id: firmware.epl8-1100
+    url: https://github.com/rafaelfrancisco-dev/fenykl/blob/epl8/README.md#how-to-install-on-the-pen-e-pl8
+    effort: expert
+    needs: Linux, a terminal, your own copy of the official 1.1 file and about 3.5 GB of build tools. This port was tested
+      on one camera.
+    going_back: The guide has you install the official 1.1 file first, to check that updating works. The same steps bring
+      it back.
+    checked_on: '2026-12-24'
+  tagline: A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II, with a PEN E-PL8 port.
   description:
   - fenykl is a firmware mod infrastructure for the Olympus OM-D E-M10 Mark II on body firmware 1.4. The camera is
     flashed once with a small loader patch; from then on the loader runs FENYKL.BIN from the SD card at boot, and
@@ -155,6 +167,17 @@ records:
     status: testing
     themes: [film-looks]
     source_ref: source.fenykl.sdk
+  - name: PEN E-PL8 port
+    summary: The loader, focus distance, depth of field and a slowest shutter speed for Auto ISO on the E-PL8, in a fork
+      by rafaelfrancisco-dev. Tested on one camera. The focus meter has not run there yet.
+    camera_ids:
+    - camera.epl8
+    status: testing
+    themes:
+    - card-loaded
+    - focus-aids
+    - exposure
+    source_ref: source.fenykl.epl8
   images:
   - path: assets/projects/fenykl/main-info-screen.jpg
     alt: The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped

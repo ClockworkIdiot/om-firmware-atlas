@@ -14,7 +14,7 @@ A deep look inside the original OM-D E-M10, with plugins that load from the SD c
 **Type:** research · **Cameras:** [OM-D E-M10 (Mark I)](#for-em10) · **Maintained by** [cmdada](https://github.com/cmdada)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>SD card plugins</li><li>Capture plugins</li><li>System emulator</li><li>Open kernel</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>SD card plugins</li><li>Capture plugins</li><li>System emulator</li><li>Open kernel</li><li>Chinese plugins and Windows builder</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -33,7 +33,7 @@ The emulator starts the real firmware as far as the menus, and an open kernel ru
 
 ### OM-D E-M10 (Mark I) { #for-em10 }
 
-**For this camera:** A research project; it does not change the camera. Covers this camera for: 4 features, including SD card plugins, Capture plugins and System emulator.
+**For this camera:** A research project; it does not change the camera. Covers this camera for: 5 features, including SD card plugins, Capture plugins and System emulator.
 { .card-for }
 
 **Get it:** [Project home](https://github.com/cmdada/em10-fw)
@@ -98,6 +98,18 @@ FreeRTOS running on the camera's processor type, in the emulator only.
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**Chinese plugins and Windows builder** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-chinese-plugins-and-windows-builder }
+
+Plugin menus in Simplified Chinese and a file you double-click to build on Windows, in a fork by CoralHymn. The original plugins still work with it.
+
+[OM-D E-M10 (Mark I)](../cameras/em10.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Status and open questions { #research-notes }
@@ -115,5 +127,6 @@ The README lists what ran on the author's camera: the loader, the capture plugin
 - [em10-fw system notes](../sources/em10-fw.system.md)
 - [em10-fw focus notes](../sources/em10-fw.focus.md)
 - [em10-fw plugin loader notes](../sources/em10-fw.plugins.md)
+- [em10-fw with Chinese plugins](../sources/em10-fw.zh.md)
 
 [Canonical record](../../records/projects/em10-fw.yaml) · Last reviewed 23 Dec 2026.

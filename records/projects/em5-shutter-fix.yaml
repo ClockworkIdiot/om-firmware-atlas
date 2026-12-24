@@ -1,0 +1,49 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em5-shutter-fix
+  title: E-M5 shutter fault fix
+  summary: Keeps an original E-M5 on 2.3 shooting when a dead front shutter curtain makes it switch off after every photo.
+  source_refs:
+  - source.em5-shutter-fix.readme
+  - source.em5-shutter-fix.report
+  topics:
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/skykery/em5-shutter-fix
+  kind: mod
+  camera_ids:
+  - camera.em5
+  contribution_home: https://github.com/skykery/em5-shutter-fix/issues
+  related_projects:
+  - project.mark-one
+  status_summary: Worked on one E-M5, the author's. The newest commit is from 2026-12-17. The repository states no licence.
+  install_guides:
+  - camera_id: camera.em5
+    firmware_id: firmware.em5-2300
+    url: https://github.com/skykery/em5-shutter-fix/blob/master/README.md#steps
+    effort: some-setup
+    needs: A computer with Python installed, a charged battery and an SD card. Only for a camera that already shows fault
+      8903.
+    going_back: The program also writes the official 2.3 file in the 1-stock folder. The guide has you install that one
+      first; the same steps bring it back.
+    checked_on: '2026-12-24'
+  tagline: A second life for an original E-M5 that switches off after each photo.
+  description:
+  - When the front shutter curtain fails, the camera shows a damage screen (fault 8903) and powers off after each shot.
+    This change skips that one check, so you can keep taking photos.
+  - It does not repair the shutter. Very fast shutter speeds may come out too bright. Every other fault warning still works.
+  - A small Python program makes the update from the official 2.3 file and changes two bytes.
+  maintainers:
+  - label: skykery
+    url: https://github.com/skykery
+  features:
+  - name: Shooting with a dead front curtain
+    summary: The camera no longer powers off with fault 8903 after each photo.
+    camera_ids:
+    - camera.em5
+    status: testing
+    themes:
+    - exposure
+    source_ref: source.em5-shutter-fix.readme

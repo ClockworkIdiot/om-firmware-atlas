@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.ep1-no-ibis-mod.readme
+  title: 'E-P1 no-IBIS mod: overview and install'
+  summary: What changes, what was tested on one camera, build and install steps.
+  source_kind: github-file
+  repo_id: repo.mrjoshmurray-ep1-no-ibis-mod
+  path: README.md
+  commit: 3d163eb689fbd2145bbf03a12b136611a91cf2aa
+  last_reviewed: '2026-12-24'

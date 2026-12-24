@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-firmware-index.readme
+  title: OM Firmware Index overview
+  summary: How the index is built, its markers and disclaimers.
+  source_kind: github-file
+  repo_id: repo.knix6593-om-firmware-index
+  path: README.md
+  commit: 670f2d35b0b0d107b056957ee84cafaecfd1acc4
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om-firmware-index.delivery
+  title: OM firmware delivery system
+  summary: How the update service answers requests, with the table of cameras.
+  source_kind: github-file
+  repo_id: repo.knix6593-om-firmware-index
+  path: docs/OM firmware delivery system.md
+  commit: 670f2d35b0b0d107b056957ee84cafaecfd1acc4
+  last_reviewed: '2026-12-24'

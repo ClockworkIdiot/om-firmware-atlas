@@ -14,6 +14,10 @@ Choose your exact model to see what you can install, and what is known about its
 
 <div class="finder-results" markdown="1">
 
+[CAMEDIA C-2 · SR973](c2.md){ data-names="Olympus CAMEDIA C-2|C-2|CAMEDIA C-2|D-230|BRIO D-230|C-2/D-230|SR973" }
+
+[E-500 · E035](e500.md){ data-names="Olympus E-500|E-500|E500|EVOLT E-500|E035|E035" }
+
 [OM-D E-M1 · E109](em1.md){ data-names="Olympus OM-D E-M1|E-M1|EM1|E-M1 Mark I|E109|E109" }
 
 [OM-D E-M1 Mark II · E125](em1-ii.md){ data-names="Olympus OM-D E-M1 Mark II|E-M1 II|E-M1 Mark II|E-M1II|EM1II|E125|E125" }
@@ -42,6 +46,8 @@ Choose your exact model to see what you can install, and what is known about its
 
 [PEN E-P3 · E085](ep3.md){ data-names="Olympus PEN E-P3|E-P3|EP3|PEN E-P3|E085|E085" }
 
+[PEN E-P5 · E108](ep5.md){ data-names="Olympus PEN E-P5|E-P5|EP5|PEN E-P5|E108|E108" }
+
 [PEN E-P7 · E142](ep7.md){ data-names="Olympus PEN E-P7|E-P7|EP7|PEN E-P7|E142|E142" }
 
 [PEN E-PL2 · E081](epl2.md){ data-names="Olympus PEN E-PL2|E-PL2|EPL2|PEN Lite E-PL2|E081|E081" }
@@ -49,6 +55,8 @@ Choose your exact model to see what you can install, and what is known about its
 [PEN E-PL3 · E086](epl3.md){ data-names="Olympus PEN E-PL3|E-PL3|PEN Lite E-PL3|EPL3|E086|E086" }
 
 [PEN E-PL8 · E126](epl8.md){ data-names="Olympus PEN E-PL8|E-PL8|EPL8|PEN Lite E-PL8|E126|E126" }
+
+[PEN E-PL9 · E133](epl9.md){ data-names="Olympus PEN E-PL9|E-PL9|EPL9|PEN Lite E-PL9|E133|E133" }
 
 [PEN E-PM2 · E101](epm2.md){ data-names="Olympus PEN E-PM2|E-PM2|PEN mini E-PM2|EPM2|E101|E101" }
 
@@ -64,7 +72,11 @@ Choose your exact model to see what you can install, and what is known about its
 
 [PEN-F · E122](pen-f.md){ data-names="Olympus PEN-F|PEN-F|PENF|E122|E122" }
 
+[SP-550UZ · E321](sp550uz.md){ data-names="Olympus SP-550UZ|SP-550UZ|SP-550 Ultra Zoom|SP550UZ|E321" }
+
 [Tough TG-7 · E145](tg7.md){ data-names="OM SYSTEM Tough TG-7|TG-7|TG7|Tough TG-7|E145|E145" }
+
+[XZ-1 · E071](xz1.md){ data-names="Olympus XZ-1|XZ-1|XZ1|E071|E071" }
 
 </div>
 
@@ -189,7 +201,7 @@ E125
 
 E125: ten everyday menu and button changes for firmware 3.7, tested on a camera by their author.
 
-3 mods or ports, 2 with a release
+4 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -245,7 +257,7 @@ E130
 
 E130: one small display change for firmware 1.2 that cleans up HDMI video, tested on a camera by its author.
 
-1 mod or port, none released yet
+2 mods or ports, none released yet
 { .card-meta }
 
 </div>
@@ -285,9 +297,9 @@ E134: dual-TruePic VIII architecture and subject-detection reference comparisons
 E097
 { .model-code }
 
-E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam.
+E097: the original 2012 E-M5, with a Mac app and firmware change for 2.3 that turn it into a USB webcam, and a fix for bodies that switch off when the shutter fails.
 
-1 mod or port, 1 with a release
+2 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -335,7 +347,7 @@ E068
 
 E068: builds for firmware 1.4 that turn off a broken stabiliser and add film looks and focus peaking, tested on a camera by their author.
 
-2 mods or ports, 2 with a release
+4 mods or ports, 2 with a release
 { .card-meta }
 
 </div>
@@ -364,6 +376,20 @@ E085
 E085: builds for firmware 1.6 that turn off a broken stabiliser and add a Portra 400 look, tested on a camera by their author.
 
 1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-P5](ep5.md){ .card-title }
+
+E108
+{ .model-code }
+
+E108: film look research for firmware 1.8. One early build ran on a camera; nothing is ready to install.
+
+No mods yet, research only
 { .card-meta }
 
 </div>
@@ -403,9 +429,9 @@ E081: focus peaking for firmware 1.4, tried on one camera by its author.
 E086
 { .model-code }
 
-E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies.
+E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies.
 
-1 mod or port, none released yet
+2 mods or ports, 1 with a release
 { .card-meta }
 
 </div>
@@ -417,9 +443,23 @@ E086: one card-loaded plugin project for firmware 1.6, with camera results repor
 E126
 { .model-code }
 
-E126: film looks and film-style effects in the Art Filter slots for firmware 1.1.
+E126: film looks in the Art Filter slots, and focus distance and depth of field from a card-loaded port, for firmware 1.1.
 
-1 mod or port, none released yet
+2 mods or ports, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[PEN E-PL9](epl9.md){ .card-title }
+
+E133
+{ .model-code }
+
+E133: two research projects for firmware 1.1. One of them found that its camera refuses updates from an SD card, so nothing can be installed yet.
+
+No mods yet, research only
 { .card-meta }
 
 </div>
@@ -447,7 +487,69 @@ E122
 
 E122: foundational HSL research; exact internal build identity matters.
 
-3 mods or ports, 3 with a release
+4 mods or ports, 3 with a release
+{ .card-meta }
+
+</div>
+
+</div>
+
+## Other
+
+<div class="camera-grid" markdown="1">
+
+<div class="camera-card" markdown="1">
+
+[CAMEDIA C-2](c2.md){ .card-title }
+
+SR973
+{ .model-code }
+
+A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control.
+
+1 mod or port, 1 with a release
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[E-500](e500.md){ .card-title }
+
+E035
+{ .model-code }
+
+E035: a 2005 Four Thirds SLR, with long exposure brackets for firmware 1.3 that its author uses on one camera.
+
+1 mod or port, none released yet
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[SP-550UZ](sp550uz.md){ .card-title }
+
+E321
+{ .model-code }
+
+A 2007 superzoom compact with a detailed hardware and firmware reference. Nothing to install.
+
+No mods yet, research only
+{ .card-meta }
+
+</div>
+
+<div class="camera-card" markdown="1">
+
+[XZ-1](xz1.md){ .card-title }
+
+E071
+{ .model-code }
+
+E071: a 2011 compact, with a child lock for firmware 1.5 that its author installed on one camera.
+
+1 mod or port, none released yet
 { .card-meta }
 
 </div>
@@ -486,6 +588,18 @@ A Color filter and its Level for black and white film looks, and favourite prese
 
 <div class="release-item" markdown="1">
 
+**CAMEDIA C-2**
+{ .release-model }
+
+[EXSpark](../projects/exspark.md) · [fw-v3.2-rc2-core-v1.2-rc2-b3](https://github.com/FamousMaslina/EXSpark/releases/tag/fw-v3.2-rc2-core-v1.2-rc2-b3) · 23 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
+{ .release-head }
+
+White balance page with presets, colour shift and a white paper reading
+
+</div>
+
+<div class="release-item" markdown="1">
+
 **OM-D E-M5 Mark II**
 { .release-model }
 
@@ -493,6 +607,18 @@ A Color filter and its Level for black and white film looks, and favourite prese
 { .release-head }
 
 Change a look on the camera: saturation, grain, glow, white balance shift, tones and tints. Changes last until the camera is switched off.
+
+</div>
+
+<div class="release-item" markdown="1">
+
+**OM-D E-M5 Mark II**
+{ .release-model }
+
+[OMLight](../projects/omlight.md) · [v1.0.2](https://github.com/nico2525nn/omlight/releases/tag/v1.0.2) · 22 Dec 2026
+{ .release-head }
+
+More reliable transfers
 
 </div>
 
@@ -517,30 +643,6 @@ Change a look on the camera: saturation, grain, glow, white balance shift, tones
 { .release-head }
 
 Studio, a recipe editor on the camera, on OMKit's loader and run from the SD card.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M10 Mark IV**
-{ .release-model }
-
-[Caduceus for E-M10 Mark IV](../projects/caduceus-em10-iv.md) · [v0.5.2-rc1](https://github.com/hessius/Caduceus-EM10IV/releases/tag/v0.5.2-rc1) · 22 Dec 2026 <span class="pill pill-alpha">Pre-release</span>
-{ .release-head }
-
-More button choices: the Delete and Super Control Panel buttons can be assigned, with new button actions and a shutter-button option in video.
-
-</div>
-
-<div class="release-item" markdown="1">
-
-**OM-D E-M10 (Mark I)**
-{ .release-model }
-
-[om10mi-mods](../projects/om10mi-mods.md) · [v132](https://github.com/Meghnus/om10mi-mods/releases/tag/v132) · 20 Dec 2026
-{ .release-head }
-
-Film grain on the colour looks, in saved JPEGs only.
 
 </div>
 

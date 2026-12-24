@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.fovea-film.readme
+  title: 'Fovea-Film: overview and install'
+  summary: Looks, effects, install steps, use, known limits and credits.
+  source_kind: github-file
+  repo_id: repo.ofo10-fovea-film
+  path: README.md
+  commit: 30a5b9c13257aea7155fea685eaf8646eaa442ed
+  last_reviewed: '2026-12-24'

@@ -1,0 +1,41 @@
+schema_version: 1
+records:
+- type: project
+  id: project.em5ii-fw
+  title: E-M5 Mark II colour research
+  summary: Shows that the E-M5 Mark II on 4.1 holds the unused colour table behind the PEN-F colour wheel. Research only.
+  source_refs:
+  - source.em5ii-fw.readme
+  - source.em5ii-fw.findings
+  topics:
+  - colour
+  - platform
+  last_reviewed: '2026-12-24'
+  url: https://github.com/harshmandan/em5ii-fw
+  kind: research
+  camera_ids:
+  - camera.em5-ii
+  contribution_home: https://github.com/harshmandan/em5ii-fw/issues
+  related_projects:
+  - project.caduceus-em5-ii
+  - project.caduceus-pen-f
+  - project.oly-fw-analysis
+  status_summary: Research only, from a single day, 2026-11-18. The repository states no licence.
+  tagline: The PEN-F colour wheel, hidden in the E-M5 Mark II.
+  description:
+  - The camera has the same 12-colour table and image path as the PEN-F, but no code or menu that uses them. The findings
+    give positions and say how each was established.
+  - A first patch passes emulator checks and was never installed. Caduceus for E-M5 Mark II has since brought colour editing
+    to this camera.
+  maintainers:
+  - label: harshmandan
+    url: https://github.com/harshmandan
+  features:
+  - name: Colour table comparison
+    summary: Matches the E-M5 Mark II image path with the PEN-F one.
+    camera_ids:
+    - camera.em5-ii
+    status: research
+    themes:
+    - colour-editing
+    source_ref: source.em5ii-fw.findings

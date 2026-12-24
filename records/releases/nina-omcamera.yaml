@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.nina-omcamera.v1.3.0
+  project_id: project.nina-omcamera
+  tag: v1.3.0
+  title: N.I.N.A. plug-in 1.3.0
+  date: '2026-11-04'
+  prerelease: false
+  camera_ids:
+  - camera.om1-ii
+  highlights:
+  - The lens works as an electronic focuser
+  - Exposure time stays in step with the camera
+  source_ref: source.nina-omcamera.readme

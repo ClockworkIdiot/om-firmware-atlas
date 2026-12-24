@@ -19,4 +19,6 @@ records:
   - E118
   project_ids:
   - project.caduceus-em5-ii
+  - project.em5ii-fw
+  - project.omlight
   coverage: initial-review

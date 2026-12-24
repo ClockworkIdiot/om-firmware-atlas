@@ -1,0 +1,55 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om5-usb-tether
+  title: OM-5 USB tethering
+  summary: Turns on hidden USB remote control on the original OM-5 with official firmware 1.2, and copies photos and focus
+    stacks to a laptop.
+  source_refs:
+  - source.om5-usb-tether.readme
+  - source.om5-usb-tether.enable
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/hexonMD/om5-usb-tether
+  kind: tool
+  camera_ids:
+  - camera.om5
+  contribution_home: https://github.com/hexonMD/om5-usb-tether/issues
+  related_projects:
+  - project.om-usb
+  - project.om-tether-browser
+  status_summary: Tested on one OM-5 with Windows. Mac capture and import inside Lightroom still need a test. The newest
+    commit is from 2026-11-20.
+  tagline: USB tethering for the original OM-5, without modified firmware.
+  description:
+  - The OM-5 menu offers no USB remote mode. The guide saves the camera's settings over Wi-Fi, changes one line and puts
+    them back. After that the camera can be controlled over USB.
+  - One press can bring in every frame of a focus bracket and the finished stack. A Lightroom plug-in is included.
+  - The firmware is not changed, but all your current settings are written back. Keep the backup the guide makes.
+  maintainers:
+  - label: hexonMD
+    url: https://github.com/hexonMD
+  links:
+  - label: Turn on USB remote
+    url: https://github.com/hexonMD/om5-usb-tether/blob/main/docs/enable-usb-remote.md
+  features:
+  - name: USB remote on stock firmware
+    summary: A changed settings backup turns on the remote mode.
+    camera_ids:
+    - camera.om5
+    status: testing
+    themes:
+    - computer
+    source_ref: source.om5-usb-tether.enable
+  - name: Focus stacks to the computer
+    summary: Copies the bracket frames and the camera's own stacked JPEG.
+    camera_ids:
+    - camera.om5
+    status: testing
+    themes:
+    - computer
+    - focus-stacking
+    source_ref: source.om5-usb-tether.readme

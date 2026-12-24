@@ -1,0 +1,20 @@
+schema_version: 1
+records:
+- type: source
+  id: source.olympus-wifi.readme
+  title: olympus-wifi overview
+  summary: What the package does, with links to its documentation.
+  source_kind: github-file
+  repo_id: repo.joergmlpts-olympus-wifi
+  path: README.md
+  commit: ba80d0fd246cf39aa6a154fb31d269bb008f7214
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.olympus-wifi.usage
+  title: olympus-wifi usage
+  summary: Connecting, installing and the four programs.
+  source_kind: github-file
+  repo_id: repo.joergmlpts-olympus-wifi
+  path: docs/source/usage.rst
+  commit: ba80d0fd246cf39aa6a154fb31d269bb008f7214
+  last_reviewed: '2026-12-24'

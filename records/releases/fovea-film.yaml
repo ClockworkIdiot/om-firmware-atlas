@@ -1,0 +1,16 @@
+schema_version: 1
+records:
+- type: release
+  id: release.fovea-film.v1.1
+  project_id: project.fovea-film
+  tag: V1.1
+  title: Fovea-Film 1.1
+  date: '2026-12-18'
+  prerelease: false
+  camera_ids:
+  - camera.epl3
+  highlights:
+  - 161 film looks in seven tabs, chosen with the Fn button
+  - Grain, halation, light leaks, date stamp and XPan frame
+  - Patcher page that runs in your browser
+  source_ref: source.fovea-film.readme

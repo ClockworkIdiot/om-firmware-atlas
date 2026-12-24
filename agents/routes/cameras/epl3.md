@@ -2,19 +2,20 @@
 
 # Olympus PEN E-PL3
 
-E086: one card-loaded plugin project for firmware 1.6, with camera results reported by its developers; addresses do not carry over to other bodies.
+E086: card-loaded plugins for firmware 1.6 with focus aids and 161 film looks, with camera results reported by their developers; addresses do not carry over to other bodies.
 
 Exact ID: `camera.epl3`. Codes: E086. [Human status view](../../../views/cameras/epl3.md).
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [epl3.yaml](../../../records/cameras/epl3.yaml) | Identity and aliases | 524 | ~131 |
+| [epl3.yaml](../../../records/cameras/epl3.yaml) | Identity and aliases | 573 | ~144 |
 | [epl3-1600.yaml](../../../records/firmware/epl3/epl3-1600.yaml) | PEN E-PL3 firmware 1.6 | 706 | ~177 |
 
 ## Existing project homes
 
 - [fovea](../projects/fovea.md): A fork of fenykl that keeps the E-PL3 1.6 line, with film looks, grain and shooting aids; partial E-M10 Mark II 1.4 build.
 - [E-PL3 firmware research](../projects/epl3-research.md): A checked map of PEN E-PL3 1.6 firmware, where each decoded instruction is tied to a hash of the official file.
+- [Fovea-Film](../projects/fovea-film.md): 161 film looks with a picker on the Fn button, grain, light leaks, a date stamp and XPan frames for the PEN E-PL3 on 1.6.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

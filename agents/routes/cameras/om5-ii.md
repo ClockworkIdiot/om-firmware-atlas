@@ -8,7 +8,7 @@ Exact ID: `camera.om5-ii`. Codes: E148. [Human status view](../../../views/camer
 
 | Read when relevant | Scope / purpose | Bytes | Approx. tokens |
 |---|---|---:|---:|
-| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 598 | ~150 |
+| [om5-ii.yaml](../../../records/cameras/om5-ii.yaml) | Identity and aliases | 628 | ~157 |
 | [om5-ii-1100.yaml](../../../records/firmware/om5-ii/om5-ii-1100.yaml) | OM-5 Mark II firmware 1.1 | 752 | ~188 |
 
 ## Existing project homes
@@ -19,6 +19,7 @@ Exact ID: `camera.om5-ii`. Codes: E148. [Human status view](../../../views/camer
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md): Ghidra disassembly and decompiler support for MN10300, AM33 and AM33-2.
 - [OMKit](../projects/omkit.md): Loader flashed once; core and modules then run from the SD card.
 - [OM-5 Mark II JP English research](../projects/om5-ii-jp-english.md): English menus on Japanese-market bodies by a resource-only change.
+- [OM Tether (browser)](../projects/om-tether-browser.md): Remote control and automatic photo transfer for the OM-5 Mark II over Wi-Fi, in your web browser. In eight languages.
 
 Build-scoped capability assertions; follow evidence IDs only as needed.
 

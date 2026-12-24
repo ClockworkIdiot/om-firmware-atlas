@@ -80,18 +80,12 @@ No release is published, so you build this yourself.
 
 ### fenykl { #fenykl }
 
-A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II.
+A loader flashed once, then plugins written in C from the SD card. E-M10 Mark II, with a PEN E-PL8 port.
 
 - **Custom looks.** Up to ten extra Picture Modes from a FENYKL.LKS file in the card root, made in the project's looks web editor (tone curve, colour, six-axis hue and saturation, sharpness and white-balance shift; .cube, .xmp and .costyle imports fitted to the look). Read only at power-on. Added on 2026-12-10; the README states no camera test.
 - **Card-loaded plugins.** A one-time loader patch runs FENYKL.BIN from the card on power-switch and battery-connect boots. Without a valid file the camera runs as stock; OK held at power-on runs no payload.
 - **Settings tab L in the Custom menu.** A native twelfth Custom menu tab, drawn and edited by the stock menu code; values are saved to the card two seconds after a change.
 - **Pre-capture.** A half press in silent sequential H starts the burst and keeps the latest 6 frames; the full press records them. Needs flash off, long-exposure NR off and S-AF or MF.
-
-![The E-M10 Mark II live-view INFO screen with labelled additions, battery 86 %, focus meter bar, PRE tag, focus distance 27.0 cm and depth of field 6 mm, on a photo with red and blue swapped](../../docs/assets/projects/fenykl/main-info-screen.jpg)
-{ .hero-image }
-
-The main plugin's additions on the live-view INFO screen. *fenykl README.*
-{ .image-caption }
 
 No release is published, so you build this yourself.
 
@@ -202,6 +196,7 @@ Stock update file OLY_E_120_1400_0000_0000.BIN, 69,599,232 bytes; the only input
 - [db firmware / om-c-firmware](../projects/db-firmware.md#for-em10-ii) · [Repository or project home](https://github.com/azqeurio/om-c-firmware)
 - [Caduceus for E-M10 Mark II](../projects/caduceus-em10-ii.md#for-em10-ii) · [Repository or project home](https://github.com/jbierling/Caduceus-EM10II)
 - [fenykl film recipes](../projects/fenykl-film-recipes.md#for-em10-ii) · [Repository or project home](https://github.com/Jakob-zett/fenykl-film-recipes)
+- [E-M1 Mark II feature ports](../projects/em1-ii-feature-ports.md#for-em10-ii) · [Repository or project home](https://github.com/kylemsguy/oly_fw_analysis)
 
 ## Named addresses { #address-list }
 

@@ -1,0 +1,57 @@
+schema_version: 1
+records:
+- type: project
+  id: project.db-link
+  title: db link
+  summary: An Android app with remote control, transfer and location tagging over Wi-Fi, plus USB tethering and star stacking.
+  source_refs:
+  - source.db-link.readme
+  topics:
+  - interfaces
+  - capture
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/azqeurio/db_link
+  kind: tool
+  camera_ids:
+  - camera.om1
+  contribution_home: https://github.com/azqeurio/db_link/issues
+  related_projects:
+  - project.db-firmware
+  - project.omlight
+  - project.oly-remote
+  status_summary: Checked on the OM-1. The page lists what to expect from other cameras. Version 1.2.0i is from 2026-07-16,
+    and nothing has changed since.
+  tagline: OI.Share features and USB control in one Android app.
+  description:
+  - Besides live view, remote shooting and transfer, it can control the camera over a USB cable and stack star photos as
+    you take them.
+  - It comes from the author of db firmware, but works with the official firmware.
+  maintainers:
+  - label: azqeurio
+    url: https://github.com/azqeurio
+  features:
+  - name: Wi-Fi remote and transfer
+    summary: Live view, shooting, location tags and photo transfer.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.db-link.readme
+  - name: USB tethering
+    summary: Control the camera from a phone over a cable.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.db-link.readme
+  - name: Live star stacking
+    summary: Stacks deep-sky photos while you shoot.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.db-link.readme

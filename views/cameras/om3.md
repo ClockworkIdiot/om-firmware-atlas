@@ -217,6 +217,8 @@ Several official filenames appear upstream; advertised version alone is not byte
 - [Historical manual update research](../projects/manual-update.md#for-om3) · [Repository or project home](https://github.com/iKenndac/om-1-manual-firmware-install)
 - [Nostalgia-OM](../projects/nostalgia-om.md#for-om3) · [Repository or project home](https://github.com/SengokuCola/Nostalgia-OM)
 - [OM-3 Minigames](../projects/om3-minigame.md#for-om3) · [Repository or project home](https://github.com/WaltNara/om3-minigame)
+- [OM-3 autofocus profiles](../projects/om3-af-profiles.md#for-om3) · [Repository or project home](https://github.com/tsmkirby/oly_fw_analysis)
+- [OM-3 Recipe Studio](../projects/om3-recipe-studio.md#for-om3) · [Repository or project home](https://github.com/roxsoulee/OM3-Recipe-Studio)
 
 ## Named addresses { #address-list }
 

@@ -1,0 +1,30 @@
+schema_version: 1
+records:
+- type: release
+  id: release.exspark.fw-v3.2-rc2-core-v1.2-rc2-b3
+  project_id: project.exspark
+  tag: fw-v3.2-rc2-core-v1.2-rc2-b3
+  title: Firmware 3.2 RC2 and Core 1.2 RC2 B3
+  date: '2026-12-23'
+  prerelease: true
+  camera_ids:
+  - camera.c2
+  highlights:
+  - White balance page with presets, colour shift and a white paper reading
+  - Outline of the focus area
+  - The newest menu changes are not yet tested on a camera
+  source_ref: source.exspark.readme
+- type: release
+  id: release.exspark.fw-v3.1-core-v1.1
+  project_id: project.exspark
+  tag: fw-v3.1-core-v1.1
+  title: Firmware 3.1 and Core 1.1
+  date: '2026-12-20'
+  prerelease: false
+  camera_ids:
+  - camera.c2
+  highlights:
+  - RAW with JPEG, manual exposure and RAW histogram
+  - Lua scripts
+  - Marked stable by the project
+  source_ref: source.exspark.readme

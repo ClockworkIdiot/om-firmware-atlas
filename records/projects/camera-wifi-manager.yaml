@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: project
+  id: project.camera-wifi-manager
+  title: Camera WiFi Manager
+  summary: Browse, download and delete photos on a camera over Wi-Fi, from Android, Windows, Mac or a browser.
+  source_refs:
+  - source.camera-wifi-manager.readme
+  topics:
+  - interfaces
+  - tooling
+  last_reviewed: '2026-12-24'
+  url: https://github.com/dpolarov/olympus-view-and-delete
+  kind: tool
+  camera_ids:
+  - camera.om1
+  contribution_home: https://github.com/dpolarov/olympus-view-and-delete/issues
+  related_projects:
+  - project.oly-remote
+  - project.omlight
+  status_summary: Lists the OM-1 and Tough TG-6 as supported; other cameras with Wi-Fi may work. Version 1.4.3 is from 2026-12-02.
+    The repository states no licence.
+  tagline: Clear out your memory card from your phone.
+  description:
+  - It can delete photos on the camera, which the maker's instructions for OI.Share do not describe. It also downloads a
+    day at a time, in the background on Android, and remembers what you already have.
+  - It works with the official firmware and changes nothing in the camera.
+  maintainers:
+  - label: dpolarov
+    url: https://github.com/dpolarov
+  features:
+  - name: Browse, download and delete
+    summary: Grid or list, by date, with RAW files shown or hidden.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.camera-wifi-manager.readme
+  - name: Connect with the QR code
+    summary: Reads the code on the camera screen, on Android.
+    camera_ids:
+    - camera.om1
+    status: released
+    themes:
+    - computer
+    source_ref: source.camera-wifi-manager.readme

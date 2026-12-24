@@ -12,10 +12,10 @@ Control the original E-M1 from your computer, with no firmware change.
 
 </div>
 
-**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
+**Type:** tool · **Cameras:** [OM-D E-M1](#for-em1), [PEN-F](#for-pen-f), [OM-D E-M1 Mark II](#for-em1-ii) · **Latest release:** [v0.11.0](https://github.com/HolmHaensel/omcap/releases/tag/v0.11.0), 16 Dec 2026 · **Maintained by** [HolmHaensel](https://github.com/HolmHaensel)
 { .facts }
 
-<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li></ul></div></div>
+<div class="drawn-screen"><div class="menu-screen"><ul><li class=is-picked>Remote control with live view</li><li>Shoot without a card</li><li>Star focus aid</li><li>Webcam output</li><li>E-M1 Mark II support</li></ul></div></div>
 
 Drawn by the Atlas from the project's feature list. Not a screenshot.
 { .image-caption }
@@ -55,6 +55,20 @@ It never writes firmware. The separate em1-fwmod patches add a few extras, such 
 { .card-get }
 
 [Install a mod on this camera](../cameras/pen-f.md) · [Research and tests](../cameras/pen-f.md#research)
+
+</div>
+
+<div class="model-panel" markdown="1">
+
+### OM-D E-M1 Mark II { #for-em1-ii }
+
+**For this camera:** A tool; it does not change the camera. Covers this camera for: E-M1 Mark II support (released).
+{ .card-for }
+
+**Get it:** [Setup guide](https://github.com/HolmHaensel/omcap/blob/998f929ca70155c77b6773f68e927ced15ea9712/docs/setup.md)
+{ .card-get }
+
+[Install a mod on this camera](../cameras/em1-ii.md) · [Research and tests](../cameras/em1-ii.md#research)
 
 </div>
 
@@ -113,6 +127,18 @@ A picture for OBS, Zoom and Teams.
 
 </div>
 
+<div class="feature-card" markdown="1">
+
+**E-M1 Mark II support** <span class="pill pill-released">Available</span>
+{ .feature-head #feature-e-m1-mark-ii-support }
+
+Remote control over Wi-Fi and USB for the E-M1 Mark II, with a new screen design, in a fork by bobczan.
+
+[OM-D E-M1 Mark II](../cameras/em1-ii.md)
+{ .card-meta }
+
+</div>
+
 </div>
 
 ## Latest release { #releases }
@@ -143,5 +169,7 @@ Built and tested on the original E-M1 with a Mac; one user runs it with a PEN-F.
 - [omcap overview](../sources/omcap.readme.md)
 - [omcap setup guide](../sources/omcap.setup.md)
 - [omcap features](../sources/omcap.features.md)
+- [omcap on the E-M1 Mark II: Wi-Fi results](../sources/omcap.mk2.md)
+- [omcap fork with E-M1 Mark II support](../sources/omcap.mk2-readme.md)
 
 [Canonical record](../../records/projects/omcap.yaml) · Last reviewed 23 Dec 2026.

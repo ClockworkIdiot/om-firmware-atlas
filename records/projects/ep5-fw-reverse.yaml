@@ -1,0 +1,71 @@
+schema_version: 1
+records:
+- type: project
+  id: project.ep5-fw-reverse
+  title: E-P5 film simulation research
+  summary: Firmware research for the PEN E-P5 on 1.8, aiming at film looks made in the camera from colour tables. In Chinese.
+  source_refs:
+  - source.ep5-fw-reverse.readme
+  - source.ep5-fw-reverse.trial
+  - source.ep5-fw-reverse.recovery
+  - source.ep5-fw-reverse.inspect
+  - source.ep5-fw-reverse.colour
+  topics:
+  - colour
+  - platform
+  - capture
+  last_reviewed: '2026-12-24'
+  url: https://github.com/thrains0220-byte/ep5-fw-reverse
+  kind: research
+  camera_ids:
+  - camera.ep5
+  contribution_home: https://github.com/thrains0220-byte/ep5-fw-reverse/issues
+  related_projects:
+  - project.caduceus-ep7
+  - project.em10-fw
+  - project.mark-one
+  status_summary: One early build (2026-11-13) ran on a camera and was removed again. Everything since is untested on a
+    camera, and the project marks it as not camera-ready. The newest commit is from 2026-12-13. No overall licence is stated;
+    some test programs use GPL code.
+  tagline: The first public firmware work on the PEN E-P5.
+  description:
+  - The aim is a full-size film-look JPEG made in the camera, with colour tables (LUTs) loaded from the SD card. Notes cover
+    the menus, photo path, card access, update lamp and memory.
+  - An early build with a softer colour curve ran on the owner's camera and saved normal RAW and JPEG files. Installing
+    the official 1.8 file brought it back to stock.
+  - A Windows program, LUT Studio, previews .cube files. The current card-loaded version has only run on a computer.
+  maintainers:
+  - label: thrains0220-byte
+    url: https://github.com/thrains0220-byte
+  links:
+  - label: The branch with this work
+    url: https://github.com/thrains0220-byte/ep5-fw-reverse/tree/work/ep5-film
+  camera_notes:
+  - camera_id: camera.ep5
+    note: Research only. The project marks its current builds as not ready for a camera.
+  features:
+  - name: Soft colour trial build
+    summary: Ran on one E-P5 and was removed by installing official firmware.
+    camera_ids:
+    - camera.ep5
+    status: research
+    themes:
+    - film-looks
+    source_ref: source.ep5-fw-reverse.trial
+  - name: Film looks from the card
+    summary: A loader, plugins and colour tables that have run on a computer only.
+    camera_ids:
+    - camera.ep5
+    status: in-development
+    themes:
+    - film-looks
+    - card-loaded
+    source_ref: source.ep5-fw-reverse.readme
+  - name: LUT Studio
+    summary: A Windows program that previews .cube files for the project.
+    camera_ids:
+    - camera.ep5
+    status: in-development
+    themes:
+    - own-looks
+    source_ref: source.ep5-fw-reverse.readme

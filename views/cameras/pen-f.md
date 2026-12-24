@@ -10,7 +10,7 @@ Model E122
 
 <section class="camera-view" id="install" data-view markdown="1">
 
-On this page: [Caduceus for PEN-F](#caduceus-pen-f) · [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware research](#oly-fw-analysis)
+On this page: [Caduceus for PEN-F](#caduceus-pen-f) · [db firmware / om-c-firmware](#db-firmware) · [Olympus firmware research](#oly-fw-analysis) · [In development](#in-development)
 { .page-jumps }
 
 
@@ -109,6 +109,15 @@ Experimental; recovery from every failure is not guaranteed. Bring saturation va
 
 </section>
 
+## In development { #in-development }
+
+### PEN-F tone curves and grain { #pen-f-tone-grain }
+
+You would have to build it yourself and there are no install steps, so no guide is linked here.
+
+[Full project details](../projects/pen-f-tone-grain.md#for-pen-f)
+
+
 ## Going back, and getting help { #help }
 
 - [Go back to stock](../../docs/going-back.md), or read what to do [if the camera will not start](../../docs/going-back.md#if-the-camera-will-not-start).
@@ -166,6 +175,8 @@ The guide specifically targets build 3101, not every file labelled 3.1.
 - [Ghidra MN103 processor module](../projects/ghidra-mn103.md#for-pen-f) · [Repository or project home](https://github.com/nsud-dev/ghidra-mn103)
 - [Caduceus for PEN-F](../projects/caduceus-pen-f.md#for-pen-f) · [Repository or project home](https://github.com/Jezzman12/caduceus-penf)
 - [E-M1 Capture (omcap)](../projects/omcap.md#for-pen-f) · [Repository or project home](https://github.com/HolmHaensel/omcap)
+- [PEN-F tone curves and grain](../projects/pen-f-tone-grain.md#for-pen-f) · [Repository or project home](https://github.com/kterui9019/oly_fw_analysis)
+- [olyom ISP bench](../projects/olyom-isp-bench.md#for-pen-f) · [Repository or project home](https://github.com/SmilingChaosCloud/olyom-isp-bench)
 
 ## Named addresses { #address-list }
 

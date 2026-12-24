@@ -1,0 +1,47 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om5-research-notes.index
+  title: OM-5 research notes overview
+  summary: Status of each topic, with its strongest result and hard limit.
+  source_kind: github-file
+  repo_id: repo.przestaw-om-5-firmware-patches
+  path: docs/index.md
+  commit: 5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om5-research-notes.lens
+  title: OM-5 lens and body communication
+  summary: Status formats, identity and protocol checks.
+  source_kind: github-file
+  repo_id: repo.przestaw-om-5-firmware-patches
+  path: docs/02-lens-body-communication.md
+  commit: 5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om5-research-notes.stabilisation
+  title: OM-5 stabilisation notes
+  summary: How body and lens stabilisation are chosen, compared with Lumix.
+  source_kind: github-file
+  repo_id: repo.przestaw-om-5-firmware-patches
+  path: docs/03-ibis-and-ois.md
+  commit: 5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om5-research-notes.ring
+  title: OM-5 aperture ring experiment
+  summary: A software route for the electronic aperture ring.
+  source_kind: github-file
+  repo_id: repo.przestaw-om-5-firmware-patches
+  path: docs/04-aperture-ring.md
+  commit: 5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om5-research-notes.stacking
+  title: OM-5 focus stacking notes
+  summary: The lens checks for bracketing and stacking.
+  source_kind: github-file
+  repo_id: repo.przestaw-om-5-firmware-patches
+  path: docs/05-focus-stacking.md
+  commit: 5a9e1d896b4c7a2b624c25d1e8f2d10ec8f57121
+  last_reviewed: '2026-12-24'

@@ -18,4 +18,5 @@ records:
   - E130
   project_ids:
   - project.em10-iii-battery-icon
+  - project.omd-add-on-firmware
   coverage: initial-review

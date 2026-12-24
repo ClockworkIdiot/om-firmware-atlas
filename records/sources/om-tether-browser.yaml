@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-tether-browser.readme
+  title: OM Tether overview
+  summary: Features and install steps for Windows and Mac.
+  source_kind: github-file
+  repo_id: repo.avold1-om-tether
+  path: README.md
+  commit: c2434bda15f9a72cb68798cc7d37a5c0e781d8f1
+  last_reviewed: '2026-12-24'

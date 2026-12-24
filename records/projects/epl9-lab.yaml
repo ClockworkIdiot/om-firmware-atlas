@@ -1,0 +1,55 @@
+schema_version: 1
+records:
+- type: project
+  id: project.epl9-lab
+  title: E-PL9 Lab
+  summary: Film look research for the PEN E-PL9 on 1.1, run in an emulator. Nothing here is ready for a camera.
+  source_refs:
+  - source.epl9-lab.readme
+  - source.epl9-lab.status
+  - source.epl9-lab.findings
+  topics:
+  - colour
+  - emulation
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/RemeraLl1/epl9-lab
+  kind: research
+  camera_ids:
+  - camera.epl9
+  contribution_home: https://github.com/RemeraLl1/epl9-lab/issues
+  related_projects:
+  - project.caduceus-epl9
+  - project.caduceus-ep7
+  - project.om-emu
+  status_summary: A research build that has not been tested on a camera. The project says there is no approved install guide.
+    The status page is from 2026-11-12 and other branches changed until 2026-11-15.
+  tagline: Finding a way to film looks on the PEN E-PL9.
+  description:
+  - The first experiment turns the two Watercolor Art Filters into looks inspired by Gold 200 and Portra 400. It builds
+    from your own official file and gives the same result each time.
+  - Emulator tests cover the menus and the update program itself. Other branches look at more recipes, open gate video and
+    the motion sensor.
+  - Another project, Caduceus for E-PL9, reports that its camera refused every update from an SD card, even the official
+    one. Read that before planning a test.
+  maintainers:
+  - label: RemeraLl1
+    url: https://github.com/RemeraLl1
+  camera_notes:
+  - camera_id: camera.epl9
+    note: Not for use on a camera.
+  features:
+  - name: Gold and Portra looks
+    summary: Two Art Filter slots changed in a build that runs in an emulator only.
+    camera_ids:
+    - camera.epl9
+    status: research
+    themes:
+    - film-looks
+    source_ref: source.epl9-lab.status
+  - name: Update program tests
+    summary: Runs parts of the camera's own update code against a copy of its memory.
+    camera_ids:
+    - camera.epl9
+    status: research
+    source_ref: source.epl9-lab.status

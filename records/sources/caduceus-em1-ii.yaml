@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.caduceus-em1-ii.port
+  title: 'Caduceus for E-M1 Mark II: port notes'
+  summary: Features, code sites, free space and camera results of the port.
+  source_kind: github-file
+  repo_id: repo.emudojo-caduceus
+  path: docs/PORT_EM1MK2.md
+  commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.caduceus-em1-ii.changelog
+  title: Caduceus for E-M1 Mark II changelog
+  summary: Each version with what was tested on the camera or only in an emulator.
+  source_kind: github-file
+  repo_id: repo.emudojo-caduceus
+  path: patches/omdem1mk2/CHANGELOG.md
+  commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.caduceus-em1-ii.memory
+  title: E-M1 Mark II memory map
+  summary: Memory layout and main parts of firmware 3.7.
+  source_kind: github-file
+  repo_id: repo.emudojo-caduceus
+  path: docs/OMD-EM1-II/ARCHITECTURE_AND_MEMORY_MAP.md
+  commit: 8bed0ae55d4e9bd4e737a23d272726b711be60c0
+  last_reviewed: '2026-12-24'

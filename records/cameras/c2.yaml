@@ -1,0 +1,21 @@
+schema_version: 1
+records:
+- type: camera
+  id: camera.c2
+  title: Olympus CAMEDIA C-2
+  summary: A 2001 compact, also sold as D-230, with released firmware that adds RAW and manual control.
+  source_refs:
+  - source.exspark.readme
+  topics: []
+  last_reviewed: '2026-12-24'
+  aliases:
+  - C-2
+  - CAMEDIA C-2
+  - D-230
+  - BRIO D-230
+  - C-2/D-230
+  model_codes:
+  - SR973
+  project_ids:
+  - project.exspark
+  coverage: initial-review

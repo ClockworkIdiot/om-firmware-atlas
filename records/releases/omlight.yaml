@@ -1,0 +1,15 @@
+schema_version: 1
+records:
+- type: release
+  id: release.omlight.v1.0.2
+  project_id: project.omlight
+  tag: v1.0.2
+  title: OMLight 1.0.2
+  date: '2026-12-22'
+  prerelease: false
+  camera_ids:
+  - camera.em5-ii
+  highlights:
+  - More reliable transfers
+  - Works from Android 10
+  source_ref: source.omlight.readme

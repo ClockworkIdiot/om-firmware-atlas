@@ -1,0 +1,11 @@
+schema_version: 1
+records:
+- type: source
+  id: source.olyom-isp-bench.readme
+  title: olyom ISP bench overview
+  summary: Input, controls, optional firmware and which stages are approximate.
+  source_kind: github-file
+  repo_id: repo.smilingchaoscloud-olyom-isp-bench
+  path: README.md
+  commit: fb1d2bb4daefd771b98da08d23569dd69a5e28d1
+  last_reviewed: '2026-12-24'

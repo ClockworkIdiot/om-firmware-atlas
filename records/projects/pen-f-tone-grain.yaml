@@ -1,0 +1,62 @@
+schema_version: 1
+records:
+- type: project
+  id: project.pen-f-tone-grain
+  title: PEN-F tone curves and grain
+  summary: Five-point tone curves for red, green and blue, film grain and gentler shading for the PEN-F on 3.1.
+  source_refs:
+  - source.pen-f-tone-grain.grain
+  - source.pen-f-tone-grain.tone
+  - source.pen-f-tone-grain.shading
+  topics:
+  - colour
+  - capture
+  - patching
+  last_reviewed: '2026-12-24'
+  url: https://github.com/kterui9019/oly_fw_analysis
+  kind: mod
+  camera_ids:
+  - camera.pen-f
+  contribution_home: https://github.com/kterui9019/oly_fw_analysis/issues
+  related_projects:
+  - project.oly-fw-analysis
+  - project.caduceus-pen-f
+  status_summary: The author confirmed the grain on a camera on 2026-11-03, the date of the newest commit. The fork offers
+    no finished file, and exported settings do not carry the grain.
+  tagline: Finer tone control and grain for the PEN-F colour profiles.
+  description:
+  - Each of the three COLOR profiles gets a tone curve with five points, for the whole picture or for red, green and blue
+    on their own, set with the dials.
+  - Film grain can be off, low, medium or high in each profile. The creative vignette gets smaller steps.
+  - It extends the PEN-F colour wheel work by fishcu, in a fork with many tests and notes.
+  maintainers:
+  - label: kterui9019
+    url: https://github.com/kterui9019
+  camera_notes:
+  - camera_id: camera.pen-f
+    note: You would have to build it yourself and there are no install steps, so no guide is linked here.
+  features:
+  - name: Five-point tone curves
+    summary: For the whole picture or red, green and blue, in each COLOR profile.
+    camera_ids:
+    - camera.pen-f
+    status: testing
+    themes:
+    - colour-editing
+    source_ref: source.pen-f-tone-grain.tone
+  - name: Film grain
+    summary: Off, low, medium or high in each COLOR profile.
+    camera_ids:
+    - camera.pen-f
+    status: testing
+    themes:
+    - grain-and-glow
+    source_ref: source.pen-f-tone-grain.grain
+  - name: Gentler vignette
+    summary: Smaller steps for the creative shading effect.
+    camera_ids:
+    - camera.pen-f
+    status: in-development
+    themes:
+    - colour-editing
+    source_ref: source.pen-f-tone-grain.shading

@@ -1,4 +1,4 @@
-"""Draw the home page's map: one island per TruePic generation, contoured around its cameras.
+"""Draw the home page's map: one island per TruePic generation and one for older cameras, contoured around its cameras.
 
 The generations come from docs/truepic-generations.md, so adding a camera page and linking it there
 is enough to put the camera on the map; the map grows taller as islands grow.
@@ -17,12 +17,12 @@ STEP = 76
 GAP = 205
 MARGIN = 130
 LEVELS = (("shoal", .12), ("shoal", .24), ("coast", .4), ("low", .56), ("mid", .72), ("high", .88), ("peak", 1.03))
-GENERATION = re.compile(r"^## (TruePic \w+)$")
+GENERATION = re.compile(r"^## (TruePic \w+|Older cameras)(?: \{.*\})?$")
 CAMERA_LINK = re.compile(r"\]\(\.\./views/cameras/([\w-]+)\.md\)")
 
 
 def generations(text):
-    """Map each linked camera page to the TruePic heading it is listed under."""
+    """Map each linked camera page to the TruePic heading, or Older cameras, it is listed under."""
     found, current = {}, None
     for line in text.splitlines():
         if heading := GENERATION.match(line):

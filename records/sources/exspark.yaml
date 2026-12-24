@@ -1,0 +1,38 @@
+schema_version: 1
+records:
+- type: source
+  id: source.exspark.readme
+  title: EXSpark overview
+  summary: Features, releases, test results, install links and sample photos.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-exspark
+  path: README.md
+  commit: 4aa66d58577358882a8cef855ef90301dca77667
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.exspark.recovery
+  title: EXSpark USB recovery research
+  summary: A possible recovery path in the C-2 boot code, not tested on a camera.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-exspark
+  path: docs/USB_RECOVERY.md
+  commit: 4aa66d58577358882a8cef855ef90301dca77667
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.exspark.changelog
+  title: EXSpark changelog
+  summary: Changes in each firmware and core version.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-exspark
+  path: CHANGELOG.md
+  commit: 4aa66d58577358882a8cef855ef90301dca77667
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.exspark.harness
+  title: EXS-Harness overview
+  summary: Emulator behind EXSpark, its supported cameras and limits.
+  source_kind: github-file
+  repo_id: repo.famousmaslina-exs-harness
+  path: README.md
+  commit: 2ea7777cd611c22d8b772109a522c12e48fd09c2
+  last_reviewed: '2026-12-24'

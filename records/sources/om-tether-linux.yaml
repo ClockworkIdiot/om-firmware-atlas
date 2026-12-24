@@ -1,0 +1,29 @@
+schema_version: 1
+records:
+- type: source
+  id: source.om-tether-linux.readme
+  title: omtether overview
+  summary: Install, desktop window, darktable bridge and astronomy use.
+  source_kind: github-file
+  repo_id: repo.n0p-om-tether
+  path: README.md
+  commit: d157993f938508634273b45ab5524fc49f45602f
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om-tether-linux.status
+  title: omtether camera results
+  summary: What worked on an OM-1 Mark II and the limits found.
+  source_kind: github-file
+  repo_id: repo.n0p-om-tether
+  path: docs/STATUS.md
+  commit: d157993f938508634273b45ab5524fc49f45602f
+  last_reviewed: '2026-12-24'
+- type: source
+  id: source.om-tether-linux.protocol
+  title: omtether protocol notes
+  summary: The commands OM Capture uses.
+  source_kind: github-file
+  repo_id: repo.n0p-om-tether
+  path: docs/PROTOCOL.md
+  commit: d157993f938508634273b45ab5524fc49f45602f
+  last_reviewed: '2026-12-24'

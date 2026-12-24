@@ -1,0 +1,62 @@
+schema_version: 1
+records:
+- type: project
+  id: project.om5-research-notes
+  title: OM-5 research notes
+  summary: Notes on lens communication, stabilisation, aperture rings, focus stacking and colour in the original OM-5 on
+    1.2.
+  source_refs:
+  - source.om5-research-notes.index
+  - source.om5-research-notes.lens
+  - source.om5-research-notes.stabilisation
+  - source.om5-research-notes.ring
+  - source.om5-research-notes.stacking
+  topics:
+  - platform
+  - capture
+  - colour
+  last_reviewed: '2026-12-24'
+  url: https://github.com/przestaw/OM-5-firmware-patches
+  kind: research
+  camera_ids:
+  - camera.om5
+  contribution_home: https://github.com/przestaw/OM-5-firmware-patches/issues
+  related_projects:
+  - project.em1-dual-is
+  - project.caduceus-om5
+  - project.em5-iii-notes
+  status_summary: A snapshot from 2026-11-12. Nothing was tested on a camera. The repository states no licence.
+  tagline: How the OM-5 talks to lenses and keeps the picture steady.
+  description:
+  - The chapters explain how lens and body exchange status, how the camera chooses between lens and sensor stabilisation,
+    and what it would take to use the aperture ring on Panasonic and Leica lenses.
+  - Each result says how strong the evidence is. Code was run in a processor emulator, never on a camera.
+  - 'Despite its name, the repository holds text only: no patches, tools or install steps.'
+  maintainers:
+  - label: przestaw
+    url: https://github.com/przestaw
+  features:
+  - name: Lens communication
+    summary: What the lens reports and how the camera reads it.
+    camera_ids:
+    - camera.om5
+    status: research
+    themes:
+    - lenses
+    source_ref: source.om5-research-notes.lens
+  - name: Aperture ring
+    summary: A software route for rings on Micro Four Thirds lenses, run in an emulator.
+    camera_ids:
+    - camera.om5
+    status: research
+    themes:
+    - lenses
+    source_ref: source.om5-research-notes.ring
+  - name: Stabilisation
+    summary: How the camera picks lens or sensor stabilisation.
+    camera_ids:
+    - camera.om5
+    status: research
+    themes:
+    - stabilisation
+    source_ref: source.om5-research-notes.stabilisation

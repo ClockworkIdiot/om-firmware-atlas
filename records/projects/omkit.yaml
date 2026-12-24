@@ -19,6 +19,7 @@ records:
   - source.omkit.apps
   - source.omkit.releases
   - source.omkit.v040
+  - source.omkit.livegnd
   topics:
   - patching
   - platform
@@ -178,3 +179,12 @@ records:
     source_ref: source.omkit.architecture
     themes:
     - card-loaded
+  - name: Live GND2 and GND4
+    summary: A graduated filter made in the camera, for JPEG and RAW, on a branch by sgirard84. GND2 was tried on a camera;
+      GND4 was not. The line between sky and ground is set in a file on the card.
+    camera_ids:
+    - camera.om5-ii
+    status: in-development
+    themes:
+    - live-nd
+    source_ref: source.omkit.livegnd

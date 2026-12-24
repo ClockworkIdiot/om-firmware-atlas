@@ -8,7 +8,7 @@ from atlas_core import GENERATED, KINDS, PAGE_KINDS, TRAIT_CATEGORIES, cost, lin
 from atlas_markup import (REFERENCE_STATUS, cell, draft_pill, evidence_label, label, nice_date, obs_attribution, record_link, releases_path,
                           report_link, symptom_title, trait_rows, trait_title, trait_value, view_path)
 from atlas_pages import camera_index, camera_page, feature_index, mods_index, project_page, record_footer, release_history
-from atlas_research import library, open_questions, reference_index, repository_list, tools_index, whats_new
+from atlas_research import apps_index, library, open_questions, reference_index, repository_list, tools_index, whats_new
 
 
 def record_page(catalogue, row):
@@ -119,6 +119,7 @@ def pages(catalogue):
     outputs["views/whats-new.md"] = whats_new(catalogue)
     outputs["views/library/index.md"] = library(catalogue)
     outputs["views/reference/index.md"] = reference_index(catalogue)
+    outputs["views/mods/apps.md"] = apps_index(catalogue)
     outputs["views/research/tools.md"] = tools_index(catalogue)
     outputs["views/research/questions.md"] = open_questions(catalogue)
     outputs["views/repos/index.md"] = repository_list(catalogue)
